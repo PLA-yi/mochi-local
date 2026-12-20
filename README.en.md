@@ -15,43 +15,57 @@
 
 > The interface is in Simplified Chinese. This build is ad hoc signed and has not been notarized by Apple. Read [Apple’s guidance on opening apps](https://support.apple.com/en-us/102445) before installing.
 
-## Product Harness · From feeds to finished work
+## How Mochi works
 
-![Mochi connects feeds, topic selection and creator preferences to long-form posts, image cards and video editing.](assets/creator-harness.png)
+[01 Agent Harness](#harness) · [02 Memory](#memory) · [03 Crawler](#crawler) · [04 System](#system)
 
-### Find an angle
+The diagrams and linked technical notes are in Simplified Chinese. Each section below summarizes the design in English.
 
-Browse RSS feeds, official announcements and community discussions in **选题广场**. Search the local text index or bring a question or link to the [research assistant](assets/home.png). Choose sources and refresh intervals in [feed settings](assets/crawler.png). If the recommended list is empty, check **最新** (Latest) or **单篇原文** (Articles). Some feeds provide excerpts and links only.
+<a id="harness"></a>
 
-Choose **创作** to start a Xiaohongshu carousel, a video or an article. You can also start directly from an item in the feed using the buttons below its preview.
+### 01 Agent Harness · A task you can inspect
 
-![The feed and its shortcuts to narration, image cards and long-form posts](assets/research.png)
+![The model receives the current project, calls editing and inspection tools, and uses the results to revise its work. The author reviews the outcome.](assets/agent-loop.png)
 
-### Xiaohongshu image cards
+“Turn this essay into four cards and keep the bookseller’s quotes intact.” Mochi provides the current selection, project notes and relevant tools. The model can inspect the essay, edit a page, preview it and use the result to correct overflow. Independent reads can run together on supported providers. Writes wait for earlier reads to finish.
 
-Design the cover, refine each page and review the sequence on the canvas. This bookstore example exported as four 1440 × 1920 JPEGs.
+You can follow a running task after refreshing the window while the local service is alive. You can also add directions, stop the task or undo recorded file changes. External calls and charges cannot be reversed. [Explore the tool loop and review process](docs/harness.md).
 
-![A four-page Xiaohongshu carousel on the Mochi canvas](assets/cards.png)
+<a id="memory"></a>
 
-### Video editing
+### 02 Memory · What carries over to the next project
 
-Import media, edit narration and arrange clips, text and audio on the timeline. Preview your work, choose a quality setting and export an MP4. Install the video tools on first use. The first export also downloads a browser for rendering.
+![Explicit instructions and edits awaiting review follow separate paths into a local tree. Projects retrieve relevant preferences as needed.](assets/memory-flow.png)
 
-![The built-in PRISM project in the video editor with live preview, layers and timeline](assets/video.png)
+“One idea per card” can apply across projects. “Four pages this time” belongs to this project. You can ask Mochi to save, revise or forget preferences. Suggestions inferred from edits wait for your review.
 
-### WeChat and X articles
+Local Markdown pages store your author profile, branch summaries, rules and examples. A task starts with the profile and project instructions, then retrieves relevant pages by topic and format. [See the six branches and memory controls](docs/memory.md).
 
-Write in Markdown and preview the layout for each platform. You can also turn an existing article into a new card or video project.
+<a id="crawler"></a>
 
-![The editor showing a WeChat preview and the controls for adapting an article](assets/writing.png)
+### 03 Crawler · From a headline to a searchable article
 
-## Memory Tree · Keep your preferences across projects
+![The scheduler stores feed entries and queues missing bodies by host. SQLite FTS5 powers text search. A separate worker groups stories for recommendations.](assets/crawler-engine.png)
 
-![Six branches cover voice, formats, products, design, workflows and vocabulary.](assets/creator-memory.png)
+Refreshes share active requests. Where supported, conditional HTTP requests skip unchanged feeds. Background workers fetch missing text from up to three sites at once, one page at a time per site. A rate-limited host can cool down while others continue. Local search covers titles, summaries and available text. Topic recommendations go through a separate grouping and ranking step.
 
-Ask Mochi to remember that you prefer one question on each cover, or give it instructions for a single video. The assistant uses your author profile and project instructions, then looks up relevant preferences as needed. Review or delete memories in **设置 → AI 记忆**.
+In one six-feed check, 63 of 66 items were published within 14 days. Of those, 39 had text immediately and the background pass added 24. The count held through two normal restarts. This measures stored text in one sample. We did not verify every word against the original pages. [Crawler design](docs/crawler.md) · [Test procedure and limits](docs/validation.md).
 
-Manual editing needs no AI credentials. Connect your preferred model provider or a locally configured Claude Code or Codex installation for AI features. Some exports require Google Chrome.
+<a id="system"></a>
+
+### 04 System · Local work and network access
+
+![The Electron interface and command line share a local workbench, project files, settings and indexes. External services provide feeds, AI tasks and downloads.](assets/system-map.png)
+
+Manual editing needs no AI credentials. Online services may receive relevant text, preferences or media. Some exports require Chrome. Install the video tools on first use. [Explore storage and network access](docs/architecture.md).
+
+## One story, three formats
+
+The same fictional bookshop visit became a [WeChat article](examples/bookshop/wechat.png), [four Xiaohongshu cards](examples/bookshop/) and a [12-second vertical MP4](https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4). We prepared the template, animation and soundtrack, then used the desktop release for rendering and export.
+
+[![An article, a carousel cover and a still from the 1080 × 1920 video. Open the MP4.](assets/case-story.png)](https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4)
+
+[Walk through the project](docs/bookshop.md) · [Feature guide](docs/features.md) · [Research](assets/research.png) · [Cards](assets/cards.png) · [Video editor](assets/book-preview.png) · [Writing](assets/writing.png)
 
 ## Install and verify
 
