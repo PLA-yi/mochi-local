@@ -1,0 +1,18 @@
+name: 功能建议 · Feature request
+description: 分享一个想让 Mochi 简化的创作步骤
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: 你想完成什么？ · What are you trying to do?
+      description: 请用公开示例描述场景，避免包含私人稿件或密钥。 / Use a public example.
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: 你希望怎样使用这个功能？ · How would it fit into your workflow?
+    validations:
+      required: true

@@ -1,0 +1,41 @@
+name: 故障反馈 · Bug report
+description: 安装、写作、信息源、导出或其他使用问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "此表单公开可见。请勿粘贴密钥、登录信息、私人稿件或完整日志。 Please redact all personal data and secrets."
+  - type: input
+    id: version
+    attributes:
+      label: Mochi 版本和 macOS 版本 · Versions
+      placeholder: "Mochi Local 0.1.0 / macOS 15 / M2"
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: 哪一步遇到问题？ · Area
+      options:
+        - 下载与安装 / Installation
+        - 选题与抓取 / Feeds
+        - 写作与记忆 / Editor and memory
+        - 模型与设置 / Providers
+        - 图文和视频导出 / Export
+        - 其他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 如何复现？ · Steps to reproduce
+      description: 如果涉及公开信息源，可以附上公开链接。 / Public source links are helpful.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 你期望看到什么？实际发生了什么？ · Expected and actual behavior
+    validations:
+      required: true
