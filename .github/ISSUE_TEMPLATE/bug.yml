@@ -1,5 +1,5 @@
 name: 故障反馈 · Bug report
-description: 安装、写作、信息源、导出或其他使用问题
+description: 安装、信息聚合、选题、图文制作和视频剪辑等问题
 title: "[Bug] "
 labels: ["bug"]
 body:
@@ -22,7 +22,9 @@ body:
         - 选题与抓取 / Feeds
         - 写作与记忆 / Editor and memory
         - 模型与设置 / Providers
-        - 图文和视频导出 / Export
+        - 小红书图文 / Xiaohongshu cards
+        - 视频制作与剪辑 / Video editing
+        - 导出 / Export
         - 其他 / Other
     validations:
       required: true
