@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" width="100%" alt="Mochi Local · 一站式自媒体创作平台，信息聚合、选题策划、小红书图文、视频剪辑">
+  <img src="assets/cover.png?v=ccf0629" width="100%" alt="Mochi Local · 一站式自媒体创作平台，信息聚合、选题策划、小红书图文、视频剪辑">
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 ## Product Harness · 从信息聚合到多平台创作
 
-![Mochi 聚合信息、辅助选题，结合项目资料和作者记忆调用工具，制作公众号与 X 长文、小红书图文或视频](assets/harness.png)
+![Mochi 聚合信息、辅助选题，结合项目资料和作者记忆调用工具，制作公众号与 X 长文、小红书图文或视频](assets/harness.png?v=ccf0629)
 
 ### 聚合信息，找到值得做的选题
 
@@ -53,7 +53,7 @@
 
 ## Memory Tree · 跨作品复用你的创作偏好
 
-![作者信息连接口味、文章类型、产品和公司、排版和配图、做法、口头说法六类记忆](assets/memory.png)
+![作者信息连接口味、文章类型、产品和公司、排版和配图、做法、口头说法六类记忆](assets/memory.png?v=ccf0629)
 
 | 适用范围 | 可以这样告诉 Mochi |
 | --- | --- |

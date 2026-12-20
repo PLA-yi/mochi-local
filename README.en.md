@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" width="100%" alt="Mochi Local · All-in-one creator platform for Mac">
+  <img src="assets/cover.png?v=ccf0629" width="100%" alt="Mochi Local · All-in-one creator platform for Mac">
 </p>
 <p align="center"><a href="README.md">简体中文</a>　·　<strong>English</strong></p>
 
@@ -17,7 +17,7 @@
 
 ## Product Harness · From feeds to finished work
 
-![Mochi connects feeds, topic selection and creator preferences to long-form posts, image cards and video editing.](assets/harness.png)
+![Mochi connects feeds, topic selection and creator preferences to long-form posts, image cards and video editing.](assets/harness.png?v=ccf0629)
 
 ### Find an angle
 
@@ -47,7 +47,7 @@ Write in Markdown and preview the layout for each platform. You can also turn an
 
 ## Memory Tree · Keep your preferences across projects
 
-![Six branches cover voice, formats, products, design, workflows and vocabulary.](assets/memory.png)
+![Six branches cover voice, formats, products, design, workflows and vocabulary.](assets/memory.png?v=ccf0629)
 
 Ask Mochi to remember that you prefer one question on each cover, or give it instructions for a single video. The assistant uses your author profile and project instructions, then looks up relevant preferences as needed. Review or delete memories in **设置 → AI 记忆**.
 
