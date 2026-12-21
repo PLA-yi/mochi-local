@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="144" viewBox="0 -3 234 72" role="img" aria-label="下载桌面版 · DMG  ·  macOS 13+">
+  <title>下载桌面版 · DMG  ·  macOS 13+</title>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',Arial,sans-serif}
+    .face{fill:#6746e5}.main{fill:white}.note{fill:#f0ebff}.symbol{stroke:white}
+    @media(prefers-color-scheme:dark){.face{fill:#6949e4}.main{fill:white}.note{fill:#f0ebff}.symbol{stroke:white}}
+  </style>
+  <rect width="234" height="66" rx="15" class="face"/>
+  <g class="symbol" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" transform="translate(17 20)">
+    <rect x="1" y="2" width="25" height="17" rx="3.1"/><path d="M13.5 19v5M8 24h11"/>
+    <path d="M195 5v11m-5-5 5 5 5-5m-12 7v1.5q0 2 2 2h10q2 0 2-2V18"/>
+  </g>
+  <text x="56" y="28" font-size="16" font-weight="630" class="main">下载桌面版</text>
+  <text x="56" y="48" font-size="12.7" font-weight="450" class="note">DMG  ·  macOS 13+</text>
+</svg>

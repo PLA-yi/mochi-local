@@ -1,80 +1,62 @@
 <p align="center">
-  <img src="assets/creator-cover.png" width="100%" alt="Mochi Local · All-in-one creator platform for Mac">
+  <img src="assets/mochi-local.svg" width="100%" alt="Mochi Local · AI creator studio for Mac">
 </p>
-<p align="center"><a href="README.md">简体中文</a>　·　<strong>English</strong></p>
 
-<h1 align="center">Mochi Local · All-in-one creator platform for Mac</h1>
-<p align="center">Follow feeds, research topics, design Xiaohongshu carousels, edit videos and prepare articles for WeChat and X on your Mac.</p>
+<p align="center"><strong>Mochi Local</strong> helps you check sources and turn one story into an article, a carousel and a video.</p>
+
 <p align="center">
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip"><strong>Download the local web version v0.2.0 (ZIP)</strong></a>　·　66 MB　·　Apple silicon　·　macOS 13.5+<br>
-  Unzip the folder and double-click <b>启动 Mochi.command</b> to open Mochi in your browser.<br>
-  <a href="#install-and-verify">Instructions</a>　·　<a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip.sha256">SHA-256 checksum</a>
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg"><img src="assets/desktop-en.svg" width="234" alt="Download desktop app · DMG · macOS 13+"></a>
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip"><img src="assets/browser-en.svg" width="234" alt="Download local web app · ZIP · macOS 13.5+"></a>
 </p>
+
 <p align="center">
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg"><img src="assets/english.png" width="238" alt="Download for Mac"></a>
+  Apple silicon · <a href="https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0">v0.2.0</a> · <a href="#install-and-verify">Install</a> · <a href="README.md">简体中文</a>
 </p>
+
 <p align="center">
-  <b>Desktop v0.2.0</b>　·　Apple silicon　·　macOS 13+　·　148 MB<br>
-  <a href="https://github.com/PLA-yi/mochi-local/releases/latest">Release notes</a>　 /　 <a href="https://github.com/PLA-yi/mochi-local/issues/new/choose">Report an issue</a>
+  <a href="https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/studio-still.webp">
+      <img src="assets/studio-demo.webp" width="100%" alt="Mochi video editor and exported clip. Open the 12-second video with sound.">
+    </picture>
+  </a>
 </p>
 
-> The interface is in Simplified Chinese. Neither download has been notarized by Apple. Read [Apple’s guidance on opening apps](https://support.apple.com/en-us/102445) before installing.
+<p align="center">
+  <a href="https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4"><strong>Watch 12s film</strong></a> · <a href="docs/bookshop.md">Project</a> · <a href="docs/features.md">Features</a>
+</p>
 
-**[New in v0.2.0](https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0)**　Turn screenshots and narration into a product video. Edit one line and Mochi retimes the following shots, captions and sound effects.
+> **Before installing**　Both builds run on your Mac and keep separate libraries. The interface is in Simplified Chinese. Neither build has been notarized by Apple. Read the [installation steps](#install-and-verify) and [Apple’s guidance](https://support.apple.com/en-us/102445). Back up your projects and quit the old version before upgrading.
 
-## How Mochi works
-
-[01 Agent Harness](#harness) · [02 Memory](#memory) · [03 Crawler](#crawler) · [04 System](#system)
-
-The diagrams and linked technical notes are in Simplified Chinese. Each section below summarizes the design in English.
-
-<a id="harness"></a>
-
-### 01 Agent Harness · A task you can inspect
-
-![The model receives the current project, calls editing and inspection tools, and uses the results to revise its work. The author reviews the outcome.](assets/agent-loop.png)
-
-“Turn this essay into four cards and keep the bookseller’s quotes intact.” Mochi provides the current selection, project notes and relevant tools. The model can inspect the essay, edit a page, preview it and use the result to correct overflow. Independent reads can run together on supported providers. Writes wait for earlier reads to finish.
-
-You can follow a running task after refreshing the window while the local service is alive. You can also add directions, stop the task or undo recorded file changes. External calls and charges cannot be reversed. [Explore the tool loop and review process](docs/harness.md).
-
-<a id="memory"></a>
-
-### 02 Memory · What carries over to the next project
-
-![Explicit instructions and edits awaiting review follow separate paths into a local tree. Projects retrieve relevant preferences as needed.](assets/memory-flow.png)
-
-“One idea per card” can apply across projects. “Four pages this time” belongs to this project. You can ask Mochi to save, revise or forget preferences. Suggestions inferred from edits wait for your review.
-
-Local Markdown pages store your author profile, branch summaries, rules and examples. A task starts with the profile and project instructions, then retrieves relevant pages by topic and format. [See the six branches and memory controls](docs/memory.md).
-
-<a id="crawler"></a>
-
-### 03 Crawler · From a headline to a searchable article
-
-![The scheduler stores feed entries and queues missing bodies by host. SQLite FTS5 powers text search. A separate worker groups stories for recommendations.](assets/crawler-engine.png)
-
-Refreshes share active requests. Where supported, conditional HTTP requests skip unchanged feeds. Background workers fetch missing text from up to three sites at once, one page at a time per site. A rate-limited host can cool down while others continue. Local search covers titles, summaries and available text. Topic recommendations go through a separate grouping and ranking step.
-
-In one six-feed check, 63 of 66 items were published within 14 days. Of those, 39 had text immediately and the background pass added 24. The count held through two normal restarts. This measures stored text in one sample. We did not verify every word against the original pages. [Crawler design](docs/crawler.md) · [Test procedure and limits](docs/validation.md).
-
-<a id="system"></a>
-
-### 04 System · Local work and network access
-
-![The Electron interface and command line share a local workbench, project files, settings and indexes. External services provide feeds, AI tasks and downloads.](assets/system-map.png)
-
-Manual editing needs no AI credentials. Online services may receive relevant text, preferences or media. Some exports require Chrome. Install the video tools on first use. [Explore storage and network access](docs/architecture.md).
+**[New in v0.2.0](https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0)**　Build a product video from screenshots and narration. Edit one line and Mochi retimes the following shots, captions and sound effects.
 
 ## One story, three formats
 
-The same fictional bookshop visit became a [WeChat article](examples/bookshop/wechat.png), [four Xiaohongshu cards](examples/bookshop/) and a [12-second vertical MP4](https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4). We prepared the template, animation and soundtrack, then used the desktop release for rendering and export.
+> I went into the bookshop for a map. I came out with a book about seabirds.
 
-[![An article, a carousel cover and a still from the 1080 × 1920 video. Open the MP4.](assets/case-story.png)](https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4)
+A fictional bookshop visit opens an essay, becomes three ideas for a weekend carousel, and plays out in four three-second shots.
 
-[Walk through the project](docs/bookshop.md) · [Feature guide](docs/features.md) · [Research](assets/research.png) · [Cards](assets/cards.png) · [Video editor](assets/book-preview.png) · [Writing](assets/writing.png)
+<p align="center">
+  <a href="examples/bookshop/wechat.png"><img width="32%" src="assets/article-en.webp" alt="Open WeChat article"></a>
+  <a href="docs/bookshop.md#一组图文每页给一个动作"><img width="32%" src="assets/carousel-en.webp" alt="View all four cards"></a>
+  <a href="https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4"><img width="32%" src="assets/film-en.webp" alt="Play the vertical film"></a>
+</p>
+
+<p align="center"><a href="examples/bookshop/article.md">Draft</a> · <a href="examples/bookshop/">Gallery</a> · <a href="assets/timeline.png">Storyboard</a></p>
+
+We prepared the copy, animation and music in advance and used Mochi Local v0.1.0 for layout, rendering and export. [Project notes and files](docs/bookshop.md).
+
+## Where to start
+
+**A question or a link**　Start with the [assistant](assets/home.png), check an item in the [research feed](assets/research.png) or [track product and model updates](docs/features.md#信息聚合与选题).
+
+**An existing draft**　Use the [editor](assets/writing.png) to preview WeChat and X layouts. Turn an article into a [carousel](assets/cards.png) and [refine a single card](assets/cards-tune.png).
+
+**Screenshots or a reference clip**　Collect your files in the [media library](assets/materials.png). Arrange shots, voice and subtitles in the [video editor](assets/book-preview.png) and export an MP4.
 
 ## Install and verify
+
+Both downloads require an Apple silicon Mac. Use the [desktop DMG](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg) for macOS 13 or later (148 MB), or the [local web ZIP](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip) for macOS 13.5 or later (66 MB).
 
 ### Local web version
 
@@ -91,7 +73,7 @@ The web version runs only on your Mac. Projects are stored in `~/Documents/Mochi
 
 ### Desktop app
 
-1. Download the DMG and its [SHA-256 file](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg.sha256) into Downloads.
+1. Download the [DMG](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg) and its [SHA-256 file](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg.sha256) into Downloads.
 2. Run the commands below in Terminal. Stop if the check fails. A matching hash verifies the file contents alone.
 3. Open the disk image and drag **Mochi Local** into **Applications**. Eject the image and launch the app from Applications.
 
@@ -102,4 +84,58 @@ shasum -a 256 -c Mochi-Local-0.2.0-mac-arm64.dmg.sha256
 
 Projects default to `~/Documents/Mochi Local/`. Preferences, memory and indexes live under `~/Library/Application Support/Mochi Local/`. Fetching feeds and using online services require a network connection. Relevant text, files and preferences may be sent to the provider you choose. Provider charges may apply.
 
-This repository distributes web and desktop builds, documentation and feedback forms. Application source code is private. GitHub’s automatic source archives contain only the public repository files.
+## How Mochi works
+
+Expand a section for an English overview. The diagrams and technical guides are in Simplified Chinese.
+
+<a id="harness"></a>
+<details>
+<summary><strong>01　How the assistant edits your work</strong></summary>
+
+![The model receives the current project, calls editing and inspection tools, and uses the results to revise its work. The author reviews the outcome.](assets/agent-loop.png)
+
+“Turn this essay into four cards and keep the bookseller’s quotes intact.” Mochi provides the current selection, project notes and relevant tools. The model can inspect the essay, edit a page, preview it and use the result to correct overflow. Independent reads can run together on supported providers. Writes wait for earlier reads to finish.
+
+You can follow a running task after refreshing the window while the local service is alive. You can also add directions, stop the task or undo recorded file changes. External calls and charges cannot be reversed. [Explore the tool loop and review process](docs/harness.md).
+
+</details>
+
+<a id="memory"></a>
+<details>
+<summary><strong>02　How memory handles preferences</strong></summary>
+
+![Explicit instructions and edits awaiting review follow separate paths into a local tree. Projects retrieve relevant preferences as needed.](assets/memory-flow.png)
+
+“One idea per card” can apply across projects. “Four pages this time” belongs to this project. You can ask Mochi to save, revise or forget preferences. Suggestions inferred from edits wait for your review.
+
+Local Markdown pages store your author profile, branch summaries, rules and examples. A task starts with the profile and project instructions, then retrieves relevant pages by topic and format. [See the six branches and memory controls](docs/memory.md).
+
+</details>
+
+<a id="crawler"></a>
+<details>
+<summary><strong>03　How the crawler finds and indexes articles</strong></summary>
+
+![The scheduler stores feed entries and queues missing bodies by host. SQLite FTS5 powers text search. A separate worker groups stories for recommendations.](assets/crawler-engine.png)
+
+Refreshes share active requests. Where supported, conditional HTTP requests skip unchanged feeds. Background workers fetch missing text from up to three sites at once, one page at a time per site. A rate-limited host can cool down while others continue. Local search covers titles, summaries and available text. Topic recommendations go through a separate grouping and ranking step.
+
+In one six-feed check, 63 of 66 items were published within 14 days. Of those, 39 had text immediately and the background pass added 24. The count held through two normal restarts. This measures stored text in one sample. We did not verify every word against the original pages. [Crawler design](docs/crawler.md) · [Test procedure and limits](docs/validation.md).
+
+</details>
+
+<a id="system"></a>
+<details>
+<summary><strong>04　What stays on your Mac</strong></summary>
+
+![The Electron interface and command line share a local workbench, project files, settings and indexes. External services provide feeds, AI tasks and downloads.](assets/system-map.png)
+
+Manual editing needs no AI credentials. Online services may receive relevant text, preferences or media. Some exports require Chrome. Install the video tools on first use. [Explore storage and network access](docs/architecture.md).
+
+</details>
+
+---
+
+This repository distributes release builds, documentation and examples. The application source code is private. GitHub’s automatic source archives contain the public repository files only.
+
+[Release checks](docs/validation.md) · [All releases](https://github.com/PLA-yi/mochi-local/releases) · [Report a bug](https://github.com/PLA-yi/mochi-local/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/PLA-yi/mochi-local/issues/new?template=feature.yml) · [简体中文](README.md)

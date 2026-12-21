@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="358" viewBox="0 0 1440 358" role="img" aria-labelledby="name desc">
+  <title id="name">Mochi Local</title>
+  <desc id="desc">AI creator studio for Mac. Mochi floats between a manuscript, a photograph and a play button.</desc>
+  <defs>
+    <linearGradient id="field" x1="0" x2=".94" y2="1">
+      <stop stop-color="#f9f8ff"/><stop offset=".54" stop-color="#eeebff"/><stop offset="1" stop-color="#dfd9ff"/>
+    </linearGradient>
+    <radialGradient id="light"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ink" x1=".35" x2=".53" y2="1">
+      <stop stop-color="#a58aff"/><stop offset=".47" stop-color="#7d60fa"/><stop offset="1" stop-color="#6042e7"/>
+    </linearGradient>
+    <linearGradient id="paper" x1=".42" x2=".47" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#f6f4ff"/>
+    </linearGradient>
+    <linearGradient id="sky" x1=".22" x2=".75" y2="1">
+      <stop stop-color="#c7bcff"/><stop offset="1" stop-color="#fff2e6"/>
+    </linearGradient>
+    <linearGradient id="gold" x1=".2" x2=".66" y2="1">
+      <stop stop-color="#ffe19a"/><stop offset="1" stop-color="#ffb452"/>
+    </linearGradient>
+    <filter id="paperShade" x="-60%" y="-50%" width="220%" height="245%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="11" stdDeviation="12" flood-color="#34227c" flood-opacity=".13"/>
+    </filter>
+    <filter id="blur" x="-60%" y="-150%" width="220%" height="400%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <clipPath id="round"><rect width="1440" height="358" rx="32"/></clipPath>
+    <clipPath id="photo"><rect x="14" y="14" width="144" height="103" rx="12"/></clipPath>
+    <path id="spark" d="M0-24C3-8 6-4 21 0C6 3 3 8 0 24C-3 8-6 3-21 0C-6-4-3-8 0-24Z"/>
+    <style>
+      .title{font:710 106px -apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif;letter-spacing:-2.4px;fill:#201d37}
+      .subtitle{font:500 32px -apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif;letter-spacing:0px;fill:#5a5478}
+      .local{fill:#6747df}
+      .night{opacity:0}
+      @media (prefers-color-scheme:dark){
+        .night{opacity:1}.title{fill:#faf9ff}.local{fill:#b29bff}.subtitle{fill:#c4bedb}
+      }
+      @keyframes breathe{0%,100%{transform:translateY(0)}46%{transform:translateY(-9px)}}
+      @keyframes blink{0%,39%,43%,100%{transform:scaleY(1)}41%{transform:scaleY(.18)}}
+      @keyframes glint{0%,100%{transform:scale(.88)}50%{transform:scale(1.14)}}
+      @keyframes peek{0%,22%,100%{transform:translateX(0)}38%,55%{transform:translateX(-9px)}70%,84%{transform:translateX(7px)}}
+      @media (prefers-reduced-motion:no-preference){
+        .mochi{animation:breathe 4.8s ease-in-out infinite}
+        .eyes{animation:blink 5.7s ease-in-out infinite}
+        .gaze{animation:peek 9.6s ease-in-out infinite}
+        .shine{animation:glint 4.8s ease-in-out infinite}
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1440" height="358" fill="url(#field)"/>
+    <ellipse cx="1070" cy="182" rx="425" ry="296" fill="url(#light)" opacity=".94"/>
+    <rect class="night" width="1440" height="358" fill="#211e36"/>
+    <path d="M676 425C780-81 1410-6 1382 205C1354 429 786 392 806 182C822 11 1196-27 1473 91" stroke="#9d86f1" stroke-opacity=".22" stroke-width="1.7" fill="none"/>
+    <g transform="translate(87 0)">
+      <text x="-6" y="187" class="title">Mochi<tspan class="local" dx="26">Local</tspan></text>
+      <text y="248" class="subtitle">AI creator studio for Mac</text>
+    </g>
+    <g transform="translate(781 116) rotate(-13 82 90)" filter="url(#paperShade)">
+      <rect y="5" width="168" height="176" rx="20" fill="#ddd5ff"/>
+      <rect width="168" height="176" rx="20" fill="url(#paper)"/>
+      <rect x="22" y="30" width="73" height="13" rx="6.5" fill="#6650dc"/>
+      <path d="M26 66H135M26 88H119M26 110H131M26 132H74" fill="none" stroke="#d4cdef" stroke-linecap="round" stroke-width="8"/>
+    </g>
+    <g transform="translate(1158 72) rotate(13 84 75)" filter="url(#paperShade)">
+      <rect y="5" width="172" height="145" rx="19" fill="#ddd5ff"/>
+      <rect width="172" height="145" rx="19" fill="url(#paper)"/>
+      <g clip-path="url(#photo)">
+        <rect width="172" height="125" fill="url(#sky)"/>
+        <circle cx="114" cy="46" r="18" fill="#fff9dc"/>
+        <path d="M0 106Q48 35 88 77T179 92V125H0Z" fill="#9e8bf7"/>
+        <path d="M23 120Q92 131 128 83Q148 56 176 93V124Z" fill="#6853d9"/>
+      </g>
+    </g>
+    <ellipse cx="1050" cy="301" rx="165" ry="10" fill="#392897" opacity=".2" filter="url(#blur)"/>
+    <g transform="translate(1051 296)">
+      <g class="mochi">
+        <path d="M-163-29C-155-79-142-126-81-160C-52-176-35-175-20-214C-12-235-6-245 10-245C32-245 35-220 48-199C62-175 96-169 122-141C148-113 160-73 167-29C172 1 131 1 101 1C59 1 33-3-2-3S-72 1-113 0Q-170 0-163-29Z" fill="url(#ink)"/>
+        <g transform="translate(-10 -97)">
+          <g class="gaze"><g class="eyes" fill="#211848">
+            <rect x="-49" y="-28" width="19" height="56" rx="9.5"/>
+            <rect x="30" y="-28" width="19" height="56" rx="9.5"/>
+          </g></g>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(1229 257) rotate(8)" filter="url(#paperShade)">
+      <rect x="-51" y="-36" width="102" height="80" rx="25" fill="#e79642"/>
+      <rect x="-51" y="-41" width="102" height="80" rx="25" fill="url(#gold)"/>
+      <path d="M-10-19Q-15-22-15-15V13Q-15 20-9 17L16 2Q21-1 16-4Z" fill="#392652"/>
+    </g>
+    <g transform="translate(925 68)"><use href="#spark" class="shine" fill="#ffb949"/></g>
+    <g transform="translate(1339 228) scale(.53)"><use href="#spark" fill="#9579ff"/></g>
+  </g>
+</svg>
