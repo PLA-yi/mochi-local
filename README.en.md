@@ -6,19 +6,21 @@
 <h1 align="center">Mochi Local · All-in-one creator platform for Mac</h1>
 <p align="center">Follow feeds, research topics, design Xiaohongshu carousels, edit videos and prepare articles for WeChat and X on your Mac.</p>
 <p align="center">
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/web-v0.1.0/Mochi-Local-Web-0.1.0-mac-arm64.zip"><strong>Download the local web version (ZIP)</strong></a>　·　50 MB　·　Apple silicon　·　macOS 13.5+<br>
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip"><strong>Download the local web version v0.2.0 (ZIP)</strong></a>　·　66 MB　·　Apple silicon　·　macOS 13.5+<br>
   Unzip the folder and double-click <b>启动 Mochi.command</b> to open Mochi in your browser.<br>
-  <a href="#install-and-verify">Instructions</a>　·　<a href="https://github.com/PLA-yi/mochi-local/releases/download/web-v0.1.0/Mochi-Local-Web-0.1.0-mac-arm64.zip.sha256">SHA-256 checksum</a>
+  <a href="#install-and-verify">Instructions</a>　·　<a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip.sha256">SHA-256 checksum</a>
 </p>
 <p align="center">
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.1.0/Mochi-Local-0.1.0-mac-arm64.dmg"><img src="assets/english.png" width="238" alt="Download for Mac"></a>
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg"><img src="assets/english.png" width="238" alt="Download for Mac"></a>
 </p>
 <p align="center">
-  <b>Desktop v0.1.0</b>　·　Apple silicon　·　macOS 13+　·　139 MB<br>
+  <b>Desktop v0.2.0</b>　·　Apple silicon　·　macOS 13+　·　148 MB<br>
   <a href="https://github.com/PLA-yi/mochi-local/releases/latest">Release notes</a>　 /　 <a href="https://github.com/PLA-yi/mochi-local/issues/new/choose">Report an issue</a>
 </p>
 
 > The interface is in Simplified Chinese. Neither download has been notarized by Apple. Read [Apple’s guidance on opening apps](https://support.apple.com/en-us/102445) before installing.
+
+**[New in v0.2.0](https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0)**　Turn screenshots and narration into a product video. Edit one line and Mochi retimes the following shots, captions and sound effects.
 
 ## How Mochi works
 
@@ -76,26 +78,26 @@ The same fictional bookshop visit became a [WeChat article](examples/bookshop/we
 
 ### Local web version
 
-1. Save the [web ZIP](https://github.com/PLA-yi/mochi-local/releases/download/web-v0.1.0/Mochi-Local-Web-0.1.0-mac-arm64.zip) and its [checksum](https://github.com/PLA-yi/mochi-local/releases/download/web-v0.1.0/Mochi-Local-Web-0.1.0-mac-arm64.zip.sha256) to Downloads. Run the commands below in Terminal. Stop if the result is not `OK`.
+1. Save the [web ZIP](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip) and its [checksum](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip.sha256) to Downloads. Run the commands below in Terminal. Stop if the result is not `OK`.
 2. Unzip the entire folder. Keep **启动 Mochi.command** next to the **runtime** folder and double-click it. Node.js is included.
 3. Leave Terminal open while using Mochi. To stop the service, press **Control + C** in that window. If the browser does not open, use the local address shown in Terminal.
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c Mochi-Local-Web-0.1.0-mac-arm64.zip.sha256
+shasum -a 256 -c Mochi-Local-Web-0.2.0-mac-arm64.zip.sha256
 ```
 
 The web version runs only on your Mac. Projects are stored in `~/Documents/Mochi Web/` and settings in `~/Library/Application Support/Mochi Web/data/`, separate from the desktop app. Click **配置 AI 模型** to connect your own provider. Background tasks may use your quota.
 
 ### Desktop app
 
-1. Download the DMG and its [SHA-256 file](https://github.com/PLA-yi/mochi-local/releases/download/v0.1.0/Mochi-Local-0.1.0-mac-arm64.dmg.sha256) into Downloads.
+1. Download the DMG and its [SHA-256 file](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg.sha256) into Downloads.
 2. Run the commands below in Terminal. Stop if the check fails. A matching hash verifies the file contents alone.
 3. Open the disk image and drag **Mochi Local** into **Applications**. Eject the image and launch the app from Applications.
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c Mochi-Local-0.1.0-mac-arm64.dmg.sha256
+shasum -a 256 -c Mochi-Local-0.2.0-mac-arm64.dmg.sha256
 ```
 
 Projects default to `~/Documents/Mochi Local/`. Preferences, memory and indexes live under `~/Library/Application Support/Mochi Local/`. Fetching feeds and using online services require a network connection. Relevant text, files and preferences may be sent to the provider you choose. Provider charges may apply.

@@ -7,18 +7,20 @@
 <p align="center">在 Mac 上聚合资讯、策划选题，把素材做成小红书图文、竖屏视频、微信公众号文章和 X 长文。</p>
 
 <p align="center">
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/web-v0.1.0/Mochi-Local-Web-0.1.0-mac-arm64.zip"><strong>下载一键启动网页版 ZIP</strong></a>　·　约 50 MB　·　Apple 芯片　·　macOS 13.5+<br>
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip"><strong>下载一键启动网页版 v0.2.0 · ZIP</strong></a>　·　约 66 MB　·　Apple 芯片　·　macOS 13.5+<br>
   解压后双击「启动 Mochi.command」，即可在默认浏览器使用。<br>
-  <a href="docs/installation.md">启动说明</a>　·　<a href="https://github.com/PLA-yi/mochi-local/releases/download/web-v0.1.0/Mochi-Local-Web-0.1.0-mac-arm64.zip.sha256">SHA-256 校验文件</a>
+  <a href="docs/installation.md">启动说明</a>　·　<a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip.sha256">SHA-256 校验文件</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.1.0/Mochi-Local-0.1.0-mac-arm64.dmg"><img src="assets/download.png" width="224" alt="下载 Mochi Local v0.1.0 安装包"></a><br>
-  <b>桌面版 v0.1.0</b>　·　Apple 芯片　·　macOS 13+　·　139 MB<br>
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg"><img src="assets/download.png" width="224" alt="下载 Mochi Local v0.2.0 安装包"></a><br>
+  <b>桌面版 v0.2.0</b>　·　Apple 芯片　·　macOS 13+　·　148 MB<br>
   <a href="docs/installation.md">安装与校验</a>　·　<a href="docs/features.md">功能地图</a>　·　<a href="docs/bookshop.md">作品案例</a>　·　<a href="docs/validation.md">实测报告</a>　·　<a href="README.en.md">English</a>
 </p>
 
 > 网页版和桌面版都在本机运行，作品与设置分开保存。两个下载包均未经 Apple 公证，请先阅读[安装说明](docs/installation.md)。应用源码未公开。
+
+**[v0.2.0 更新](https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0)**　从「产品宣传片」开始，把截图、台词和音乐编排成片。改一句旁白，后面的字幕和动作会跟着调整。[查看制作步骤](docs/features.md#视频与声音)
 
 ## Mochi 怎么工作
 
