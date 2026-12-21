@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 4 295 80" width="295" height="80" role="img" aria-label="Mochi Local">
+  <style>
+    :root {
+      --ink: #1C1B1F;
+      --muted: #6E6A75;
+      --rule: #E4E1E8;
+      --mochi-top: #a68afa;
+      --mochi-bot: #7355eb;
+      --mochi-rim: #7A58DC;
+      --eye: #1B124B;
+      --shadow: rgba(27, 18, 75, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #F2F0F5;
+        --muted: #9C97A6;
+        --rule: #2D2A33;
+        --mochi-top: #C3AAFF;
+        --mochi-bot: #9474EE;
+        --mochi-rim: #A88CF5;
+        --eye: #191042;
+        --shadow: rgba(0, 0, 0, 0.35);
+      }
+    }
+    .wordmark {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Helvetica Neue", sans-serif;
+      font-size: 35px;
+      font-weight: 670;
+      letter-spacing: -0.032em;
+      fill: var(--ink);
+    }
+    .meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.4px;
+      letter-spacing: 0.06em;
+      fill: var(--muted);
+    }
+    .mochi-body {
+      transform-origin: 54px 68px;
+      animation: breathe 4.8s ease-in-out infinite;
+    }
+    .eyes {
+      transform-origin: 54px 46px;
+      animation: blink 6.5s ease-in-out infinite;
+    }
+    @keyframes breathe {
+      0%, 100% { transform: scaleY(1) scaleX(1); }
+      50% { transform: scaleY(1.03) scaleX(0.985); }
+    }
+    @keyframes blink {
+      0%, 94%, 100% { transform: scaleY(1); }
+      97% { transform: scaleY(0.12); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mochi-body, .eyes { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="mochiGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="var(--mochi-top)"/>
+      <stop offset="100%" stop-color="var(--mochi-bot)"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="54" cy="69" rx="27" ry="2.6" fill="var(--shadow)"/>
+
+  <g class="mochi-body">
+    <g transform="translate(-132.5, 9.3) scale(0.175)">
+      <path fill="url(#mochiGrad)" stroke="var(--mochi-rim)" stroke-width="3"
+            d="M876 279C889 213 914 166 983 136C1053 106 1033 57 1071 57C1107 57 1096 110 1152 136C1215 165 1246 214 1257 274C1269 332 1195 330 1145 328Q1061 324 984 328C921 332 865 329 876 279Z"/>
+    </g>
+    <g class="eyes" fill="var(--eye)">
+      <rect x="44" y="41" width="3.9" height="10.8" rx="1.95"/>
+      <rect x="60" y="41" width="3.9" height="10.8" rx="1.95"/>
+    </g>
+  </g>
+
+  <line x1="102" y1="24" x2="102" y2="66" stroke="var(--rule)" stroke-width="1"/>
+  <text x="119" y="45" class="wordmark">Mochi Local</text>
+  <text x="121" y="65" class="meta">CREATOR STUDIO FOR MAC</text>
+</svg>

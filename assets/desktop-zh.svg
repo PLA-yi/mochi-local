@@ -1,15 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="468" height="144" viewBox="0 -3 234 72" role="img" aria-label="下载桌面版 · DMG  ·  macOS 13+">
-  <title>下载桌面版 · DMG  ·  macOS 13+</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 48" width="148" height="48" role="img" aria-label="下载桌面版">
   <style>
-    text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',Arial,sans-serif}
-    .face{fill:#6746e5}.main{fill:white}.note{fill:#f0ebff}.symbol{stroke:white}
-    @media(prefers-color-scheme:dark){.face{fill:#6949e4}.main{fill:white}.note{fill:#f0ebff}.symbol{stroke:white}}
+    :root{--paper:#27242e;--ink:#fff;--line:#27242e}
+    @media (prefers-color-scheme:dark) { :root{--paper:#ecebf2;--ink:#1b1b22;--line:#ecebf2} }
+    text{font:550 14px -apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",sans-serif;fill:var(--ink)}
   </style>
-  <rect width="234" height="66" rx="15" class="face"/>
-  <g class="symbol" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" transform="translate(17 20)">
-    <rect x="1" y="2" width="25" height="17" rx="3.1"/><path d="M13.5 19v5M8 24h11"/>
-    <path d="M195 5v11m-5-5 5 5 5-5m-12 7v1.5q0 2 2 2h10q2 0 2-2V18"/>
-  </g>
-  <text x="56" y="28" font-size="16" font-weight="630" class="main">下载桌面版</text>
-  <text x="56" y="48" font-size="12.7" font-weight="450" class="note">DMG  ·  macOS 13+</text>
+  <rect x="2.5" y="3.5" width="143" height="41" rx="11" stroke="var(--line)" fill="var(--paper)"/>
+  <g transform="translate(14 14.5) scale(.79)" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16h14q2 0 2-2V6q0-2-2-2H5q-2 0-2 2v8q0 2 2 2ZM12 16v4m-4 0h8"/></g>
+  <text x="76" y="29" text-anchor="middle">下载桌面版</text>
+  <path d="M126 18v11m-4-4 4 4 4-4" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

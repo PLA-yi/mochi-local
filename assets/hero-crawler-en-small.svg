@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -5 408 160" width="408" height="160" role="img" aria-label="Crawler Harness">
+  <style>
+    :root {
+      --bg: #f8f8fa;
+      --border: #eeeeF2;
+      --ink: #1F1E24;
+      --ink-soft: #6C6876;
+      --sub: #625E6C;
+      --muted: #7B7686;
+      --paper: #FFFFFF;
+      --paper-back: #F2F0F7;
+      --line: #D5D0E0;
+      --line-soft: #E8E5F0;
+      --accent: #7654D6;
+      --accent-dark: #5A3BB3;
+      --accent-soft: #EFEAFC;
+      --shadow: rgba(31, 30, 36, 0.07);
+      --glass: rgba(255, 255, 255, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #19191F;
+        --border: #2B2A33;
+        --ink: #F2F0F6;
+        --ink-soft: #bab6c7;
+        --sub: #ABA6B5;
+        --muted: #B3ABBE;
+        --paper: #302e3b;
+        --paper-back: #22212b;
+        --line: #575468;
+        --line-soft: #454252;
+        --accent: #A589F4;
+        --accent-dark: #8668DE;
+        --accent-soft: #403663;
+        --shadow: rgba(0, 0, 0, 0.34);
+        --glass: rgba(31, 30, 38, 0.07);
+      }
+    }
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Helvetica Neue", Arial, sans-serif; }
+    @keyframes inspect {
+      0%, 12%, 86%, 100% { transform: translateX(0); }
+      37%, 53% { transform: translateX(-7px); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .lens { animation: inspect 9s ease-in-out infinite; }
+    }
+  </style>
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#211a38" flood-opacity=".085"/>
+    </filter>
+    <filter id="soft" x="-50%" y="-130%" width="200%" height="360%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <clipPath id="lens-clip">
+      <circle cx="236" cy="184" r="35"/>
+    </clipPath>
+  </defs>
+
+  <rect x=".5" y=".5" width="399" height="149" rx="16" fill="var(--bg)" stroke="var(--border)"/>
+  <text x="21" y="53" font-size="20" font-weight="600" fill="var(--ink)" letter-spacing="-.3">Crawler Harness</text>
+  <text x="21" y="83" font-size="15.5" fill="var(--sub)">Trace a claim back<tspan x="21" dy="22">to its original source.</tspan></text>
+  <path d="M371 28l10-10m-10 0h10v10" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(139 -53) scale(.71)">
+    <!-- 接触阴影 -->
+    <ellipse cx="196" cy="254" rx="89" ry="6" fill="var(--shadow)" filter="url(#soft)"/>
+
+    <!-- 底层档案纸 -->
+    <g filter="url(#shadow)" transform="rotate(-5 190 185)">
+      <rect x="104" y="109" width="166" height="142" rx="7" fill="var(--paper-back)" stroke="var(--line)"/>
+      <line x1="124" y1="132" x2="178" y2="132" stroke="var(--line)" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="124" y1="146" x2="244" y2="146" stroke="var(--line-soft)" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- 主档案纸 -->
+    <g filter="url(#shadow)" transform="rotate(2.2 192 184)">
+      <rect x="102" y="106" width="168" height="144" rx="7" fill="var(--paper)" stroke="var(--line)"/>
+      <!-- 页眉档案记号 -->
+      <rect x="122" y="124" width="34" height="5" rx="2.5" fill="var(--ink)" opacity="0.78"/>
+      <circle cx="246" cy="126.5" r="3.5" fill="none" stroke="var(--line)" stroke-width="1.5"/>
+      <line x1="122" y1="138" x2="250" y2="138" stroke="var(--line-soft)" stroke-width="1.2"/>
+
+      <!-- 正文行 -->
+      <line x1="122" y1="154" x2="246" y2="154" stroke="var(--line)" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="122" y1="167" x2="232" y2="167" stroke="var(--line)" stroke-width="2.6" stroke-linecap="round"/>
+
+      <!-- 紫色核对高亮与手画下划线 -->
+      <rect x="120" y="177" width="126" height="13" rx="3" fill="var(--accent-soft)"/>
+      <line x1="124" y1="183.5" x2="240" y2="183.5" stroke="var(--ink-soft)" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M122 193.5c22-2 46 2 70 0s34-1.8 52-0.5" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
+      <path d="M113 178v14" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round"/>
+
+      <!-- 下方正文行 -->
+      <line x1="122" y1="208" x2="244" y2="208" stroke="var(--line)" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="122" y1="221" x2="210" y2="221" stroke="var(--line)" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="122" y1="234" x2="172" y2="234" stroke="var(--line-soft)" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+
+    <g class="lens">
+    <!-- 放大镜投影 -->
+    <circle cx="239" cy="191" r="37" fill="var(--shadow)"/>
+    <path d="M266 218l38 37" stroke="var(--shadow)" stroke-width="13" stroke-linecap="round"/>
+
+    <!-- 镜片内部放大细节 -->
+    <circle cx="236" cy="184" r="35" fill="var(--paper)"/>
+    <g clip-path="url(#lens-clip)">
+      <rect x="196" y="170" width="84" height="26" fill="var(--accent-soft)"/>
+      <line x1="200" y1="164" x2="270" y2="164" stroke="var(--line)" stroke-width="3.2" stroke-linecap="round"/>
+      <text x="236" y="190" text-anchor="middle" font-size="21" font-weight="660" letter-spacing=".5" fill="var(--ink)">1966</text>
+      <path d="M200 196c18-2.2 38 2.2 68-0.6" fill="none" stroke="var(--accent)" stroke-width="2.8" stroke-linecap="round"/>
+      <line x1="200" y1="209" x2="256" y2="209" stroke="var(--line)" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+
+    <!-- 镜片玻璃质感与高光 -->
+    <circle cx="236" cy="184" r="35" fill="var(--glass)"/>
+    <path d="M214 166a28 28 0 0 1 28-8" fill="none" stroke="var(--paper)" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+    <circle cx="254" cy="166" r="2.2" fill="var(--paper)" opacity="0.85"/>
+
+    <!-- 放大镜镜框与手柄 -->
+    <path d="M261 209l9 9" stroke="var(--ink-soft)" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M268 216l34 34" stroke="var(--ink)" stroke-width="10.5" stroke-linecap="round"/>
+    <path d="M273 221l24 24" stroke="var(--accent)" stroke-width="3.2" stroke-linecap="round" opacity="0.9"/>
+    <circle cx="236" cy="184" r="36.5" fill="none" stroke="var(--ink)" stroke-width="4"/>
+    <circle cx="236" cy="184" r="32.5" fill="none" stroke="var(--accent)" stroke-width="1.2" opacity="0.55"/>
+    </g>
+  </g>
+</svg>

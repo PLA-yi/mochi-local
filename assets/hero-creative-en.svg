@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -5 410 296" width="410" height="296" role="img" aria-label="Creative Harness">
+  <style>
+    :root {
+      --bg: #f8f8fa;
+      --border: #eeeeF2;
+      --ink: #1F1E24;
+      --ink-soft: #6C6876;
+      --sub: #625E6C;
+      --muted: #7B7686;
+      --paper: #FFFFFF;
+      --paper-back: #F2F0F7;
+      --line: #D5D0E0;
+      --line-soft: #E8E5F0;
+      --accent: #7654D6;
+      --accent-dark: #5B3CB5;
+      --accent-soft: #EFEAFC;
+      --shadow: rgba(31, 30, 36, 0.07);
+      --print-bg: #F4F1FA;
+      --wood: #EFE1CC;
+      --ferrule: #CFCAD9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #19191F;
+        --border: #2B2A33;
+        --ink: #F2F0F6;
+        --ink-soft: #bab6c7;
+        --sub: #ABA6B5;
+        --muted: #B3ABBE;
+        --paper: #302e3b;
+        --paper-back: #22212b;
+        --line: #575468;
+        --line-soft: #454252;
+        --accent: #A589F4;
+        --accent-dark: #8465DE;
+        --accent-soft: #403663;
+        --shadow: rgba(0, 0, 0, 0.34);
+        --print-bg: #211f2d;
+        --wood: #5C5042;
+        --ferrule: #4F4B5E;
+      }
+    }
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Helvetica Neue", Arial, sans-serif; }
+    @keyframes settle {
+      0%, 62%, 100% { transform: translate(0, 0); }
+      74%, 82% { transform: translate(4px, -5px); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .pencil { animation: settle 9s ease-in-out infinite; }
+    }
+  </style>
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#211a38" flood-opacity=".085"/>
+    </filter>
+    <filter id="soft" x="-50%" y="-130%" width="200%" height="360%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <clipPath id="print-clip">
+      <rect x="124" y="122" width="132" height="72" rx="4"/>
+    </clipPath>
+    <pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <path d="M0 0V3" stroke="var(--paper)" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="399" height="285" rx="18" fill="var(--bg)" stroke="var(--border)"/>
+
+  <text x="26" y="46" font-size="24" font-weight="600" fill="var(--ink)" letter-spacing="-0.01em">Creative Harness</text>
+  <text x="26" y="72" font-size="14.5" fill="var(--sub)">Turn notes into a draft. Edit one page at a time.</text>
+  <path d="M360 43l13-13m-13 0h13v13" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 接触阴影 -->
+  <ellipse cx="196" cy="254" rx="89" ry="6" fill="var(--shadow)" filter="url(#soft)"/>
+
+  <!-- 底层稿纸 -->
+  <g filter="url(#shadow)" transform="rotate(4.5 196 184)">
+    <rect x="110" y="109" width="166" height="142" rx="7" fill="var(--paper-back)" stroke="var(--line)"/>
+  </g>
+
+  <!-- 主版面纸页 -->
+  <g filter="url(#shadow)" transform="rotate(-2 192 184)">
+    <rect x="106" y="106" width="168" height="144" rx="7" fill="var(--paper)" stroke="var(--line)"/>
+
+    <!-- 克制的月亮与山形版画 -->
+    <rect x="124" y="122" width="132" height="72" rx="4" fill="var(--print-bg)" stroke="var(--line-soft)"/>
+    <g clip-path="url(#print-clip)">
+      <!-- 版画中的月亮与远山 -->
+      <circle cx="219" cy="146" r="14.5" fill="var(--accent)"/>
+      <path d="M132 136h49m-47 5h30m-24 5h31" stroke="var(--line)" stroke-linecap="round"/>
+      <path d="M122 182l21-13 20-16 17 15 12-9 25 13 20-17 22 12v32H122Z" fill="var(--line)"/>
+      <path d="M123 194l23-24 9 4 9-8 16 10 22-15 8 6 13-9 36 25v15H123Z" fill="var(--accent)" opacity=".6"/>
+      <path d="M124 194l19-12 27 7 37-19 18 10 33-12v32H124Z" fill="var(--ink)" opacity=".94"/>
+      <path d="M170 189l37-19 18 10 33-12v32H147Z" fill="url(#hatch)" opacity=".55"/>
+    </g>
+
+    <!-- 版面排版正文 -->
+    <line x1="124" y1="209" x2="212" y2="209" stroke="var(--ink-soft)" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="124" y1="221" x2="246" y2="221" stroke="var(--line)" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="124" y1="233" x2="196" y2="233" stroke="var(--line)" stroke-width="2.6" stroke-linecap="round"/>
+
+    <!-- 手画紫色批注线 -->
+    <path d="M122 227.5c18-2.5 34 2.5 52-0.5s28-1.5 46 0.2" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <g class="pencil">
+  <!-- 铅笔接触阴影 -->
+  <path d="M225 230 L323 139" stroke="var(--shadow)" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- 精致的紫色铅笔（笔尖落在批注末端） -->
+  <g transform="translate(222 226) rotate(-43)">
+    <!-- 铅笔木质削尖与石墨笔尖 -->
+    <polygon points="0,0 20,-5.5 20,5.5" fill="var(--wood)" stroke="var(--ink)" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="0,0 7.5,-2.1 7.5,2.1" fill="var(--ink)"/>
+    <!-- 紫色六角笔杆（双面明暗） -->
+    <rect x="20" y="-5.5" width="96" height="5.5" fill="var(--accent)"/>
+    <rect x="20" y="0" width="96" height="5.5" fill="var(--accent-dark)"/>
+    <rect x="20" y="-5.5" width="96" height="11" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
+    <!-- 金属箍 -->
+    <rect x="116" y="-5.5" width="10" height="11" fill="var(--ferrule)" stroke="var(--ink)" stroke-width="1.2"/>
+    <line x1="121" y1="-5.5" x2="121" y2="5.5" stroke="var(--ink-soft)" stroke-width="0.9"/>
+    <!-- 橡皮头 -->
+    <path d="M126 -5.5h8a3.5 3.5 0 0 1 3.5 3.5v4a3.5 3.5 0 0 1-3.5 3.5h-8z" fill="var(--accent-soft)" stroke="var(--ink)" stroke-width="1.2"/>
+  </g>
+  </g>
+</svg>

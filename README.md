@@ -1,40 +1,39 @@
 <p align="center">
-  <img src="assets/mochi-local.svg" width="100%" alt="Mochi Local · 爬虫 Harness 与创作 Harness">
+  <img src="assets/hero-mark.svg" width="292" alt="Mochi Local">
 </p>
 
-<p align="center"><strong>Mochi Local</strong> 是运行在 Mac 本地的创作工具，用来核对原始出处，也能把同一份资料做成文章、小红书图文和短片。</p>
+<p align="center">在 Mac 上查原文、写文章、做图文和短片。</p>
 
 <p align="center">
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg"><img src="assets/desktop-zh.svg" width="234" alt="下载桌面版 · DMG · macOS 13+"></a>
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip"><img src="assets/browser-zh.svg" width="234" alt="下载本地网页版 · ZIP · macOS 13.5+"></a>
+  <a href="docs/crawler.md"><picture><source media="(max-width: 600px)" width="408" srcset="assets/hero-crawler-small.svg"><img src="assets/hero-crawler.svg" width="49%" alt="爬虫 Harness · 找到原文，核对引文和出处"></picture></a>
+  <a href="docs/harness.md"><picture><source media="(max-width: 600px)" width="408" srcset="assets/hero-creative-small.svg"><img src="assets/hero-creative.svg" width="49%" alt="创作 Harness · 带着资料写稿，选中一页单独改"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg"><img src="assets/desktop-zh.svg" width="140" alt="下载桌面版 · DMG · macOS 13+"></a>
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip"><img src="assets/browser-zh.svg" width="140" alt="下载本地网页版 · ZIP · macOS 13.5+"></a>
 </p>
 
 <p align="center">
   Apple 芯片 · <a href="https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0">v0.2.0</a> · <a href="docs/installation.md">安装说明</a> · <a href="README.en.md">English</a>
 </p>
 
+---
+
 <a id="crawler"></a>
 
 ## 爬虫 Harness
 
-写东西最容易写偏的地方，往往是一个顺手带过的「首次」。拿阿波罗 8 号那张著名的彩色《地出》来说，很容易顺口写成「人类第一次从月球轨道拍到地球」。
+从月球轨道拍下第一张地球照片的，真是阿波罗 8 号吗？
 
-[月球轨道器 1 号档案](https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/)记录的是 1966 年 8 月 23 日首次从月球轨道拍下地球。[阿波罗 8 号档案](https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/)记录的是首次载人绕月。1968 年 12 月 24 日，比尔·安德斯在飞船上拍下了那张彩色的《地出》。
+- **1966 年 8 月 23 日**　[月球轨道器 1 号](https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/)首次从月球轨道拍下地球。
+- **1968 年 12 月 24 日**　[阿波罗 8 号](https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/)首次载人绕月。比尔·安德斯在飞船上拍下了彩色的《地出》。
 
-<p align="center">
-<a href="docs/crawler.md">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/crawler-zh-small.svg">
-    <img src="assets/crawler-zh.svg" width="100%" alt="爬虫 Harness 从本地全文库、公开网页、论文和原帖取证，按需补查，保留出处、分歧和适用范围。">
-  </picture>
-</a>
-</p>
+遇到这类具体问题，Mochi 会自己决定翻本地全文库还是顺着引用回读原文，也能换语种找反例。它会根据证据是否充分、搜索结果是否重复，决定继续补查还是停下来，把出处、原句和待查问题记进资料卡。
 
-碰到具体问题，Mochi 会按需要翻本地全文库，顺着引用读回原始网页、论文或原帖，也能换一种语言找反例。搜来搜去都是同一批链接，或手头的材料已经够用，它可以停下来，把出处、原句、适用范围和还没查清的问题一起记进资料卡。
+开启模型分工后，轻量模型负责常规搜集。遇到会改变结论的分歧，Mochi 可以请主模型复核。
 
-开启模型分工后，轻量模型负责常规搜集和比对。遇到会改变结论的分歧，Mochi 可以把原问题和已读材料交给主模型研判一轮，或者继续深挖。
-
-我们故意把 1966 年那条摘录的链接换成了 1968 年那一页，程序提示「对应原文的已读部分没有这句原话」。它只查已读片段里的原句，漏读或概括走样仍需作者确认。
+> 我们故意给 1966 年的摘录配上了 1968 年的链接。Mochi 提示「对应原文的已读部分没有这句原话」。它只核对已读片段，漏读或概括走样仍要作者把关。
 
 [爬虫设计](docs/crawler.md) · [错引记录](examples/earthrise/checks.json) · [补读实测](docs/validation.md#一次来源抽样)
 
@@ -42,18 +41,11 @@
 
 ## 创作 Harness
 
-前面查回来的资料卡会留在项目里，写到一半随时能回查原文和日期。像「每页只讲一件事」这类长期习惯记在作者偏好里按需读取，「这次做三页」则只管眼前这篇。
+查回来的资料卡留在项目里，随时能核对原句和日期。「每页只讲一件事」这类长期偏好按需读取，「这次做三页」只管眼下这篇。
 
-<p align="center">
-<a href="docs/harness.md">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/creative-zh-small.svg">
-    <img src="assets/creative-zh.svg" width="100%" alt="创作 Harness 按需读取资料卡、作者记忆和本篇要求，编辑后根据长文审读、逐页预览或成片检查结果局部返修。">
-  </picture>
-</a>
-</p>
+> 第二页的开头改短一点，署名留着。
 
-觉得第二页太挤，可以直接选中这一页，告诉 Mochi「开头改短一点，署名留着」。重新渲染这一页就能看版面。改得不合意，还可以撤销这一轮记录的文件修改。
+选中第二页，把这句话发给 Mochi，就能单独预览改过的这一页。不满意，还可以撤销本轮记录的文件修改。
 
 <p align="center">
   <a href="examples/earthrise/01.jpg"><img width="32%" src="examples/earthrise/01.jpg" alt="封面。地出，从月球轨道看地球，谁按下了第一次快门？"></a>
@@ -61,11 +53,11 @@
   <a href="examples/earthrise/03.jpg"><img width="32%" src="examples/earthrise/03.jpg" alt="1968 年，阿波罗 8 号首次载人绕月。"></a>
 </p>
 
-《地出》示例由人提供网址、摘录、文案与版式，没有调用外部模型，只跑了抓取、错引核对和图文导出。
-
-我们还单独测了一次文章改写。把 1966 年那句指定为保留句，再把一版只讲安德斯的短稿送进去，程序报出 1 处遗漏。补回原句后再测，遗漏归零。
+这组《地出》的网址、摘录、文案和版式都由人提供，未调用外部模型，只跑了抓取、错引核对和导出。另一次改稿测试里，我们把 1966 年那句设为保留句，只写安德斯的短稿被标出 1 处遗漏。补回原句，检查通过。
 
 [创作工具](docs/harness.md) · [测试与影像署名](examples/earthrise/README.md) · [试做这组图](examples/earthrise/README.md#自己试一次)
+
+---
 
 ## 地图和海鸟
 
@@ -92,9 +84,11 @@
   <a href="https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4"><img width="32%" src="assets/film-zh.webp" alt="播放竖屏短片"></a>
 </p>
 
-<p align="center"><a href="examples/bookshop/article.md">读文字原稿</a>　·　<a href="examples/bookshop/">图文原图</a>　·　<a href="assets/timeline.png">看分镜</a></p>
+<p align="center"><a href="examples/bookshop/article.md">读文字原稿</a> · <a href="examples/bookshop/">图文原图</a> · <a href="assets/timeline.png">看分镜</a></p>
 
 书店示例全部使用预先准备好的文案、动画和配乐，在 Mochi Local v0.1.0 里完成排版、渲染和导出。
+
+---
 
 ## 从哪里开始
 
@@ -102,7 +96,7 @@
 - 手里已经有稿子，直接进[长文编辑器](assets/writing.png)看公众号和 X 版式，或者去[画布](assets/cards.png)上[微调图文](assets/cards-tune.png)。
 - 带着截图或参考片来做视频，先整理[素材库](assets/materials.png)，再去[剪辑台](assets/book-preview.png)对字幕和配音。
 
-其余功能位置和实测情况整理在 [功能地图](docs/features.md) 与 [版本实测](docs/validation.md)。
+其余功能位置和实测情况整理在[功能地图](docs/features.md)与[版本实测](docs/validation.md)。
 
 ## 下载与首次启动
 
@@ -119,7 +113,8 @@
 
 [安装与常见问题](docs/installation.md)　·　[安装包实测](docs/validation.md)　·　[所有版本](https://github.com/PLA-yi/mochi-local/releases)
 
-## Mochi 怎么工作
+<details>
+<summary><strong>架构说明、服务与数据边界</strong></summary>
 
 展开查看架构图和实例，也可以直接读 [爬虫 Harness](docs/crawler.md) · [创作 Harness](docs/harness.md) · [记忆系统](docs/memory.md) · [系统架构](docs/architecture.md)。
 
@@ -180,6 +175,8 @@
 桌面端和命令行共用项目与数据目录。你可以直接编辑本地作品。抓取、联网搜索与远程 AI 功能会连接对应服务，相关文本、素材和偏好可能发给你配置的服务商。部分图文导出依赖 Chrome，视频工具首次使用时单独安装。
 
 [系统组件、存储位置和联网边界](docs/architecture.md)
+
+</details>
 
 </details>
 

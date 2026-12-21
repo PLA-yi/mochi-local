@@ -1,36 +1,39 @@
 <p align="center">
-  <img src="assets/mochi-local-en.svg" width="100%" alt="Mochi Local · Crawler Harness and Creative Harness">
+  <img src="assets/hero-mark.svg" width="292" alt="Mochi Local">
 </p>
 
-<p align="center"><strong>Mochi Local</strong> is a Mac app for checking primary sources and turning one set of notes into articles, cards, and short videos.</p>
+<p align="center">Turn sources into articles, cards and short films on your Mac.</p>
 
 <p align="center">
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg"><img src="assets/desktop-en.svg" width="234" alt="Download desktop app · DMG · macOS 13+"></a>
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip"><img src="assets/browser-en.svg" width="234" alt="Download local web app · ZIP · macOS 13.5+"></a>
+  <a href="docs/crawler.md"><picture><source media="(max-width: 600px)" width="408" srcset="assets/hero-crawler-en-small.svg"><img src="assets/hero-crawler-en.svg" width="49%" alt="Crawler Harness — check a quote against its source"></picture></a>
+  <a href="docs/harness.md"><picture><source media="(max-width: 600px)" width="408" srcset="assets/hero-creative-en-small.svg"><img src="assets/hero-creative-en.svg" width="49%" alt="Creative Harness — write from notes and revise individual pages"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg"><img src="assets/desktop-en.svg" width="140" alt="Download desktop app · DMG · macOS 13+"></a>
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip"><img src="assets/browser-en.svg" width="140" alt="Download local web app · ZIP · macOS 13.5+"></a>
 </p>
 
 <p align="center">
   Apple silicon · <a href="https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0">v0.2.0</a> · <a href="#install-and-verify">Install</a> · <a href="README.md">简体中文</a>
 </p>
 
+---
+
 <a id="crawler"></a>
 
 ## Crawler Harness
 
-"First" claims get mixed up easily. The crawler harness reads local notes and original pages, and can stop when results repeat or the evidence is sufficient, then logs quotes and gaps. With model routing enabled, a lightweight model can handle routine searches and ask the main model to weigh a dispute that could change the answer.
+Did Apollo 8 really take the first photograph of Earth from lunar orbit?
 
-<p align="center">
-<a href="docs/crawler.md">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/crawler-en-small.svg">
-    <img src="assets/crawler-en.svg" width="100%" alt="Mochi checks local text, web pages, papers and posts. It can follow leads to find the original wording, conflicting evidence and limits.">
-  </picture>
-</a>
-</p>
+- **1966**　[Lunar Orbiter 1](https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/) took the first photograph of Earth from lunar orbit.
+- **1968**　[Apollo 8](https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/) became the first crewed spacecraft to orbit the Moon. Bill Anders took the famous color photograph *Earthrise* on that flight.
 
-Two NASA archives show two different "firsts." [Lunar Orbiter 1 in 1966](https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/) took the first photograph of Earth from lunar orbit. [Apollo 8 in 1968](https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/) was the first crewed mission to orbit the Moon. Bill Anders took the famous color photograph *Earthrise* on that flight.
+Mochi decides what to look up in local notes and original sources. It can dig deeper or stop when results repeat or the evidence is sufficient. It saves quotes, sources and open questions together.
 
-We deliberately paired the 1966 quote with the 1968 page. Mochi flagged the missing passage. It can only check the text it has read. The writer still needs to check the context.
+With model routing on, a lightweight model handles routine searches. Mochi can ask the main model to review a disagreement that could change the answer.
+
+> We paired the 1966 quote with the 1968 page on purpose, and Mochi flagged the missing passage. It only checks text it has read, so the writer still verifies context.
 
 [Crawler design](docs/crawler.md) · [Test data](examples/earthrise/checks.json) · [Feed checks](docs/validation.md#一次来源抽样)
 
@@ -38,18 +41,11 @@ We deliberately paired the 1966 quote with the 1968 page. Mochi flagged the miss
 
 ## Creative Harness
 
-The creative harness keeps sources, author preferences and project notes separate. You can re-render one card or lock required sentences in a draft. Undo restores tracked local files. It cannot recall requests already sent to a model or image service.
+Saved source cards stay with the project for quick fact-checking. Long-term author preferences stay separate from notes meant only for the current piece.
 
-<p align="center">
-<a href="docs/harness.md">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/creative-en-small.svg">
-    <img src="assets/creative-en.svg" width="100%" alt="Mochi combines source notes, author preferences and the brief. Article review, card previews and video checks guide local edits.">
-  </picture>
-</a>
-</p>
+> Shorten the opening on the second card. Keep the credit.
 
-These three cards tell the two stories side by side.
+Select that card and send Mochi the request. Preview just that page, or undo the tracked local file changes. Undo cannot recall requests already sent to a model or image service.
 
 <p align="center">
   <a href="examples/earthrise/01.jpg"><img width="32%" src="examples/earthrise/01.jpg" alt="Earthrise. Who took the first photograph from lunar orbit?"></a>
@@ -57,9 +53,11 @@ These three cards tell the two stories side by side.
   <a href="examples/earthrise/03.jpg"><img width="32%" src="examples/earthrise/03.jpg" alt="The 1968 view from the first crewed flight around the Moon."></a>
 </p>
 
-We supplied the *Earthrise* URLs, quotes, copy and layout. Mochi fetched the pages, checked the quotes and rendered the cards without calling an external model. A separate article test caught the missing sentence about 1966.
+We supplied the *Earthrise* URLs, quotes, copy, and layout ourselves. Mochi fetched the pages, checked the quotes, and rendered the cards without calling an external model. In a separate test, we marked the 1966 sentence as required. Mochi flagged its omission from a draft about Anders and passed the revision once we put it back.
 
 [Editing tools](docs/harness.md) · [Test notes and image credits](examples/earthrise/README.md) · [Try it](examples/earthrise/README.md#自己试一次)
+
+---
 
 ## A map and a book about seabirds
 
@@ -87,6 +85,8 @@ A Saturday bookshop trip for a map ends with a seabird book, a fictional story a
 <p align="center"><a href="examples/bookshop/article.md">Draft</a> · <a href="examples/bookshop/">Gallery</a> · <a href="assets/timeline.png">Storyboard</a></p>
 
 It uses pre-made assets laid out and exported in Mochi Local v0.1.0.
+
+---
 
 ## Where to start
 
@@ -130,7 +130,8 @@ shasum -a 256 -c Mochi-Local-0.2.0-mac-arm64.dmg.sha256
 
 Projects default to `~/Documents/Mochi Local/`. Preferences, memory and indexes live under `~/Library/Application Support/Mochi Local/`. Fetching feeds and using online services require a network connection. Relevant text, files and preferences may be sent to the provider you choose. Provider charges may apply.
 
-## How Mochi works
+<details>
+<summary><strong>Architecture, services and data</strong></summary>
 
 Expand a section for an English overview. The diagrams and technical guides are in Simplified Chinese.
 
@@ -175,6 +176,8 @@ In one six-feed check, 63 of 66 items were published within 14 days. Of those, 3
 ![The Electron interface and command line share a local workbench, project files, settings and indexes. External services provide feeds, AI tasks and downloads.](assets/system-map.png)
 
 Manual editing needs no AI credentials. Online services may receive relevant text, preferences or media. Some exports require Chrome. Install the video tools on first use. [Explore storage and network access](docs/architecture.md).
+
+</details>
 
 </details>
 
