@@ -2,7 +2,7 @@
   <img src="assets/mochi-local.svg" width="100%" alt="Mochi Local · 爬虫 Harness 与创作 Harness">
 </p>
 
-<p align="center"><strong>Mochi Local</strong> 帮你核对原文，把选题做成文章、小红书图文和视频。</p>
+<p align="center"><strong>Mochi Local</strong> 是运行在 Mac 本地的创作工具，用来核对原始出处，也能把同一份资料做成文章、小红书图文和短片。</p>
 
 <p align="center">
   <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg"><img src="assets/desktop-zh.svg" width="234" alt="下载桌面版 · DMG · macOS 13+"></a>
@@ -15,9 +15,11 @@
 
 <a id="crawler"></a>
 
-## 01　爬虫 Harness
+## 爬虫 Harness
 
-**搜什么、查多深、何时停，由 Mochi 判断。** 它可以从本地全文库找到线索，沿引用读回原文，也可以换一种语言找反例。启用模型分工后，遇到会改变结论的分歧，还能请主模型研判一轮或持续深研。
+写东西最容易写偏的地方，往往是一个顺手带过的「首次」。拿阿波罗 8 号那张著名的彩色《地出》来说，很容易顺口写成「人类第一次从月球轨道拍到地球」。
+
+[月球轨道器 1 号档案](https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/)记录的是 1966 年 8 月 23 日首次从月球轨道拍下地球。[阿波罗 8 号档案](https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/)记录的是首次载人绕月。1968 年 12 月 24 日，比尔·安德斯在飞船上拍下了那张彩色的《地出》。
 
 <p align="center">
 <a href="docs/crawler.md">
@@ -28,20 +30,19 @@
 </a>
 </p>
 
-**阿波罗 8 号的《地出》，是从月球轨道拍到的第一张地球照片吗？** 两份 NASA 档案里的「首次」，说的是两件事。
+碰到具体问题，Mochi 会按需要翻本地全文库，顺着引用读回原始网页、论文或原帖，也能换一种语言找反例。搜来搜去都是同一批链接，或手头的材料已经够用，它可以停下来，把出处、原句、适用范围和还没查清的问题一起记进资料卡。
 
-- **[1966 年 8 月 23 日](https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/)**　月球轨道器 1 号首次**从月球轨道拍下地球**。
-- **[1968 年 12 月 24 日](https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/)**　比尔·安德斯在**首次载人绕月**任务中拍下彩色的《地出》。
+开启模型分工后，轻量模型负责常规搜集和比对。遇到会改变结论的分歧，Mochi 可以把原问题和已读材料交给主模型研判一轮，或者继续深挖。
 
-我们把第一条摘录的出处故意换成第二页。Mochi 提示「对应原文的已读部分没有这句原话」。[查看检查记录](examples/earthrise/checks.json)
+我们故意把 1966 年那条摘录的链接换成了 1968 年那一页，程序提示「对应原文的已读部分没有这句原话」。它只查已读片段里的原句，漏读或概括走样仍需作者确认。
 
-[**深入爬虫 Harness →**](docs/crawler.md)　[补读实测](docs/validation.md#一次来源抽样)
+[爬虫设计](docs/crawler.md) · [错引记录](examples/earthrise/checks.json) · [补读实测](docs/validation.md#一次来源抽样)
 
 <a id="harness"></a>
 
-## 02　创作 Harness
+## 创作 Harness
 
-**把资料和要求交给 Mochi，随时接手修改。** 它能回查原文和作者偏好，根据审读意见改一段正文，或看过预览后只调整一页图文。剪产品片时，改一句旁白，后面的镜头和字幕会跟着调整。你可以中途补充要求，也可以撤销已记录的文件修改。
+前面查回来的资料卡会留在项目里，写到一半随时能回查原文和日期。像「每页只讲一件事」这类长期习惯记在作者偏好里按需读取，「这次做三页」则只管眼前这篇。
 
 <p align="center">
 <a href="docs/harness.md">
@@ -52,7 +53,7 @@
 </a>
 </p>
 
-**用三张图讲清两个「首次」。** 封面用安德斯的彩色照片提问，第二页翻回 1966 年的黑白地球，最后一页揭晓两年后这次拍摄的特别之处。
+觉得第二页太挤，可以直接选中这一页，告诉 Mochi「开头改短一点，署名留着」。重新渲染这一页就能看版面。改得不合意，还可以撤销这一轮记录的文件修改。
 
 <p align="center">
   <a href="examples/earthrise/01.jpg"><img width="32%" src="examples/earthrise/01.jpg" alt="封面。地出，从月球轨道看地球，谁按下了第一次快门？"></a>
@@ -60,11 +61,15 @@
   <a href="examples/earthrise/03.jpg"><img width="32%" src="examples/earthrise/03.jpg" alt="1968 年，阿波罗 8 号首次载人绕月。"></a>
 </p>
 
-我们指定档案、文案和版式，由 Mochi 读取网页、核对引文并渲染三页图文。另一次改稿检查中，Mochi 检出了被删掉的 1966 年原句。两项测试均未调用外部模型。[查看测试与影像署名](examples/earthrise/README.md)
+《地出》示例由人提供网址、摘录、文案与版式，没有调用外部模型，只跑了抓取、错引核对和图文导出。
 
-[**深入创作 Harness →**](docs/harness.md)　[试试这份简报](examples/earthrise/README.md#自己试一次)
+我们还单独测了一次文章改写。把 1966 年那句指定为保留句，再把一版只讲安德斯的短稿送进去，程序报出 1 处遗漏。补回原句后再测，遗漏归零。
 
-## 一个选题，三种成品
+[创作工具](docs/harness.md) · [测试与影像署名](examples/earthrise/README.md) · [试做这组图](examples/earthrise/README.md#自己试一次)
+
+## 地图和海鸟
+
+周六下午走进街角书店，本来只想买一本地图，出门时手里却多了一本讲海鸟的书。
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4">
@@ -79,9 +84,7 @@
   <a href="https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4"><strong>有声原片 12 秒</strong></a> · <a href="docs/bookshop.md">制作手记</a> · <a href="docs/features.md">功能地图</a>
 </p>
 
-> 周六下午，我走进街角那家书店，本来只想买一本地图。出来的时候，手里却多了一本关于海鸟的书。
-
-这段虚构的书店偶遇，写进长文是一个开场，做成图文是三个逛店玩法，剪成短片则是四个三秒镜头。
+这件事是虚构的，我们拿它看同一条线索在不同载体里怎么换节奏。放进长文里，它是一段慢悠悠的开场。拆成四张小红书图文，得落成三个具体的逛店动作。剪进 12 秒竖屏短片，就只剩四个三秒镜头，多余的铺垫一句都放不下。
 
 <p align="center">
   <a href="examples/bookshop/wechat.png"><img width="32%" src="assets/article-zh.webp" alt="阅读公众号长图"></a>
@@ -91,15 +94,15 @@
 
 <p align="center"><a href="examples/bookshop/article.md">读文字原稿</a>　·　<a href="examples/bookshop/">图文原图</a>　·　<a href="assets/timeline.png">看分镜</a></p>
 
-示例使用预先准备的文案、动画和配乐，在 Mochi Local v0.1.0 中排版、渲染和导出。[查看制作记录](docs/bookshop.md)
+书店示例全部使用预先准备好的文案、动画和配乐，在 Mochi Local v0.1.0 里完成排版、渲染和导出。
 
 ## 从哪里开始
 
-**只有一个问题**　把链接贴到[首页助手](assets/home.png)，或在[选题广场](assets/research.png)打开一条消息，先看出处，再决定要不要写。也可以[追踪产品和模型](docs/features.md#信息聚合与选题)的版本与价格变化。
+- 手头只有问题或链接，先在[首页助手](assets/home.png)和[选题广场](assets/research.png)查出处。
+- 手里已经有稿子，直接进[长文编辑器](assets/writing.png)看公众号和 X 版式，或者去[画布](assets/cards.png)上[微调图文](assets/cards-tune.png)。
+- 带着截图或参考片来做视频，先整理[素材库](assets/materials.png)，再去[剪辑台](assets/book-preview.png)对字幕和配音。
 
-**手里已经有稿子**　在[长文编辑器](assets/writing.png)预览公众号和 X 版式。想把文章改成小红书图文，可以在[画布](assets/cards.png)看整组节奏，再[精修其中一页](assets/cards-tune.png)。
-
-**有截图或参考片**　从[素材库](assets/materials.png)整理素材，在[视频剪辑台](assets/book-preview.png)调整画面、字幕和配音，最后导出 MP4。[查看视频与声音指南](docs/features.md#视频与声音)
+其余功能位置和实测情况整理在 [功能地图](docs/features.md) 与 [版本实测](docs/validation.md)。
 
 ## 下载与首次启动
 

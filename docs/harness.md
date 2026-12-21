@@ -1,8 +1,10 @@
 [Mochi 首页](../README.md)　/　**创作 Harness** · [记忆](memory.md) · [爬虫 Harness](crawler.md) · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
 
-# 创作 Harness · 一句要求怎样落到作品上
+# 创作 Harness 的执行与改稿循环
 
-**「把这篇文章做成三张图，第二页那句原话别动。」** 这句话同时指定了形式、改动位置和保留内容。Mochi 让模型读到当前项目、调用相应工具，再把真实的文件内容、预览或错误交回来。作者可以中途补充要求，也可以在审阅后撤销有记录的改动。
+把一句具体的改稿要求交给 Mochi，比如只调图文里的某一页，或者重写一段正文但保留某句原话，背后要同时处理项目资料、作者长期偏好和本篇要求。
+
+改写长文草稿时，可以把不能丢的原话设成保留句。写入前程序会核对新旧正文，只要这句消失了就不会覆盖现稿。
 
 <p align="center">
 <a href="../examples/earthrise/README.md">

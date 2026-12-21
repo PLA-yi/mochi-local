@@ -1,8 +1,10 @@
 [Mochi 首页](../README.md)　/　[创作 Harness](harness.md) · [记忆](memory.md) · **爬虫 Harness** · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
 
-# 爬虫 Harness · 怎么判断还要不要查
+# 爬虫 Harness 的查证机制
 
-**哪一份新证据可能改变现在的答案？** 如果问题只是《地出》的拍摄日期，照片档案就很有用。如果作者还想写「第一张」，查找更早的任务记录才有意义。
+二手文章来回转述，搜上几页，原始出处和后人的概括就混在一起了。
+
+核对《地出》时，我们把 NASA 的[月球轨道器 1 号档案](https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/)和[阿波罗 8 号档案](https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/)连同各自的摘录交给了 Mochi。抓取网页后，两条摘录在对应页面里都能找到。把 1966 年那条摘录的链接故意换成 1968 年那一页再查，程序提示「对应原文的已读部分没有这句原话」。
 
 <p align="center">
 <a href="../examples/earthrise/README.md">

@@ -2,7 +2,7 @@
   <img src="assets/mochi-local-en.svg" width="100%" alt="Mochi Local · Crawler Harness and Creative Harness">
 </p>
 
-<p align="center"><strong>Mochi Local</strong> helps you check sources and turn one story into an article, a carousel and a video.</p>
+<p align="center"><strong>Mochi Local</strong> is a Mac app for checking primary sources and turning one set of notes into articles, cards, and short videos.</p>
 
 <p align="center">
   <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg"><img src="assets/desktop-en.svg" width="234" alt="Download desktop app · DMG · macOS 13+"></a>
@@ -15,9 +15,9 @@
 
 <a id="crawler"></a>
 
-## 01　Crawler Harness
+## Crawler Harness
 
-**Mochi chooses what to search for, how far to go and when to stop.** It can start with the local index, follow citations to the original work or look for counterexamples in another language. With model routing enabled, it can hand a dispute to the main model for one turn or keep it on for deeper research.
+"First" claims get mixed up easily. The crawler harness reads local notes and original pages, and can stop when results repeat or the evidence is sufficient, then logs quotes and gaps. With model routing enabled, a lightweight model can handle routine searches and ask the main model to weigh a dispute that could change the answer.
 
 <p align="center">
 <a href="docs/crawler.md">
@@ -28,20 +28,17 @@
 </a>
 </p>
 
-**Was Apollo 8’s *Earthrise* the first photograph of Earth from lunar orbit?** Two NASA records describe different firsts.
+Two NASA archives show two different "firsts." [Lunar Orbiter 1 in 1966](https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/) took the first photograph of Earth from lunar orbit. [Apollo 8 in 1968](https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/) was the first crewed mission to orbit the Moon. Bill Anders took the famous color photograph *Earthrise* on that flight.
 
-- **[August 23, 1966](https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/)**　Lunar Orbiter 1 took the **first photograph of Earth from lunar orbit**.
-- **[December 24, 1968](https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/)**　Bill Anders captured the color *Earthrise* on the **first crewed mission to orbit the Moon**.
+We deliberately paired the 1966 quote with the 1968 page. Mochi flagged the missing passage. It can only check the text it has read. The writer still needs to check the context.
 
-We deliberately attributed the first excerpt to the second page. Mochi flagged that the passage was missing from the text it had read. [Inspect both source notes and the mismatch](examples/earthrise/checks.json).
-
-[**Crawler details →**](docs/crawler.md) · [Six-feed test](docs/validation.md#一次来源抽样)
+[Crawler design](docs/crawler.md) · [Test data](examples/earthrise/checks.json) · [Feed checks](docs/validation.md#一次来源抽样)
 
 <a id="harness"></a>
 
-## 02　Creative Harness
+## Creative Harness
 
-**Give Mochi a brief, then revise the part that needs work.** It can check a claim against project notes, keep a sentence intact during a rewrite and inspect an individual card. Change one line of narration in a product video and later shots and subtitles move with it. You can interrupt a task or undo recorded file edits.
+The creative harness keeps sources, author preferences and project notes separate. You can re-render one card or lock required sentences in a draft. Undo restores tracked local files. It cannot recall requests already sent to a model or image service.
 
 <p align="center">
 <a href="docs/harness.md">
@@ -52,7 +49,7 @@ We deliberately attributed the first excerpt to the second page. Mochi flagged t
 </a>
 </p>
 
-**Two firsts, three frames.** Open with the familiar color photograph, rewind to the black-and-white image from 1966, then return to Anders and the first crewed flight around the Moon.
+These three cards tell the two stories side by side.
 
 <p align="center">
   <a href="examples/earthrise/01.jpg"><img width="32%" src="examples/earthrise/01.jpg" alt="Earthrise. Who took the first photograph from lunar orbit?"></a>
@@ -60,11 +57,11 @@ We deliberately attributed the first excerpt to the second page. Mochi flagged t
   <a href="examples/earthrise/03.jpg"><img width="32%" src="examples/earthrise/03.jpg" alt="The 1968 view from the first crewed flight around the Moon."></a>
 </p>
 
-**What we tested**　We supplied the sources, copy and layout. Mochi fetched the pages, checked the quotes, detected a missing sentence in an article rewrite test and rendered these three cards. No external model was called in this example. [Test notes and image credits](examples/earthrise/README.md).
+We supplied the *Earthrise* URLs, quotes, copy and layout. Mochi fetched the pages, checked the quotes and rendered the cards without calling an external model. A separate article test caught the missing sentence about 1966.
 
-[**Creative details →**](docs/harness.md) · [Try the brief](examples/earthrise/README.md#自己试一次)
+[Editing tools](docs/harness.md) · [Test notes and image credits](examples/earthrise/README.md) · [Try it](examples/earthrise/README.md#自己试一次)
 
-## One story, three formats
+## A map and a book about seabirds
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4">
@@ -79,9 +76,7 @@ We deliberately attributed the first excerpt to the second page. Mochi flagged t
   <a href="https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4"><strong>Watch 12s film</strong></a> · <a href="docs/bookshop.md">Project</a> · <a href="docs/features.md">Features</a>
 </p>
 
-> I went into the bookshop for a map. I came out with a book about seabirds.
-
-A fictional bookshop visit opens an essay, becomes three ideas for a weekend carousel, and plays out in four three-second shots.
+A Saturday bookshop trip for a map ends with a seabird book, a fictional story adapted into an article, cards, and a 12-second clip.
 
 <p align="center">
   <a href="examples/bookshop/wechat.png"><img width="32%" src="assets/article-en.webp" alt="Open WeChat article"></a>
@@ -91,7 +86,7 @@ A fictional bookshop visit opens an essay, becomes three ideas for a weekend car
 
 <p align="center"><a href="examples/bookshop/article.md">Draft</a> · <a href="examples/bookshop/">Gallery</a> · <a href="assets/timeline.png">Storyboard</a></p>
 
-We prepared the copy, animation and music in advance and used Mochi Local v0.1.0 for layout, rendering and export. [Project notes and files](docs/bookshop.md).
+It uses pre-made assets laid out and exported in Mochi Local v0.1.0.
 
 ## Where to start
 
