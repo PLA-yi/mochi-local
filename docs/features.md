@@ -1,4 +1,4 @@
-[Mochi 首页](../README.md)　/　[Harness](harness.md) · [记忆](memory.md) · [爬虫](crawler.md) · [系统](architecture.md) · **功能** · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
+[Mochi 首页](../README.md)　/　[创作 Harness](harness.md) · [记忆](memory.md) · [爬虫 Harness](crawler.md) · [系统](architecture.md) · **功能** · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
 
 # 功能地图 · 从选题到成片
 
@@ -54,4 +54,4 @@
 
 [书店竖屏短视频案例](bookshop.md)展示另一种画幅。两个示例都经过导出验证。直接向社交平台自动发帖、所有第三方服务在所有地区的可用性均不在本版验证范围内。
 
-[Mochi 首页](../README.md)　/　[Harness](harness.md) · [记忆](memory.md) · [爬虫](crawler.md) · [系统](architecture.md) · **功能** · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
+[Mochi 首页](../README.md)　/　[创作 Harness](harness.md) · [记忆](memory.md) · [爬虫 Harness](crawler.md) · [系统](architecture.md) · **功能** · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)

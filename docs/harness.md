@@ -1,8 +1,49 @@
-[Mochi 首页](../README.md)　/　**Harness** · [记忆](memory.md) · [爬虫](crawler.md) · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
+[Mochi 首页](../README.md)　/　**创作 Harness** · [记忆](memory.md) · [爬虫 Harness](crawler.md) · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
 
-# Agent Harness · 一次创作任务怎样执行
+# 创作 Harness · 一句要求怎样落到作品上
 
-Mochi 把任务交给模型时，也要决定模型能读哪些资料、能调用哪些工具、执行结果怎么返回，以及作者怎样检查和撤销。这里以把一篇随笔改成小红书图文为例，说明各个环节的责任。
+**「把这篇文章做成三张图，第二页那句原话别动。」** 这句话同时指定了形式、改动位置和保留内容。Mochi 让模型读到当前项目、调用相应工具，再把真实的文件内容、预览或错误交回来。作者可以中途补充要求，也可以在审阅后撤销有记录的改动。
+
+<p align="center">
+<a href="../examples/earthrise/README.md">
+  <picture>
+    <source media="(max-width: 600px)" srcset="../assets/creative-zh-small.svg">
+    <img src="../assets/creative-zh.svg" width="100%" alt="项目资料、作者记忆和本篇要求进入创作任务。根据文章审读、图文预览和视频检查结果局部修正。">
+  </picture>
+</a>
+</p>
+
+[查看图文原图](../examples/earthrise/README.md)　·　[改写保留句](#改写时保留关键句)　·　[书店的三种成品](bookshop.md)　·　[回看爬虫 Harness](crawler.md)
+
+## 写作时能重新查证
+
+从调研带进项目的资料卡保留问题、结论与链接，也可以标明摘录、事件日期、适用范围和反证。需要时，助手通过 `read_context` 回读资料和原文索引，缺少的工具可以按权限加载。看到一个值得追问的「首次」，可以在写作中回查档案。
+
+比如[《地出》案例](../examples/earthrise/README.md)里，两张资料卡分别回答「第一次从月轨拍到地球」和「首次载人绕月」。如果标题把两件事混在一起，应该改标题。正文末尾的一句补充，无法替单独流传的封面解释清楚。
+
+**作者记忆与项目要求分开。** 「每页只讲一件事」可以是长期偏好，「这次做三页」只管本篇。任务按需读取作者信息、项目要求、素材和相关的[记忆页面](memory.md)。一篇文章里引用的第三方实测也不能写成作者亲历。
+
+## 改写时保留关键句
+
+重写整篇文章或指定章节时，`write_draft` 可以在 `preserve` 中列出现稿里必须保留的原句。例如下面这句。
+
+> 1966 年，月球轨道器 1 号首次从月球轨道拍下地球。
+
+- 写入之前，程序对照改前和改后的正文。忽略部分排版标记、空白和标点。若作者指定的句子在原文中存在，改写后却消失，本次重写不会覆盖现稿。
+- 整篇超长而做额外精简时，若精简稿丢失指定句，则保留精简前的版本。
+- 这个检查适用于指定了保留句的文章重写。手动编辑、图文排版和视频字幕有各自的检查方式。即使一句话完整保留，仍需要核对它在新语境下是否准确。
+
+[查看漏掉原句和恢复原句的两份测试输入](../examples/earthrise/checks.json) · [打开第二页图文成品](../examples/earthrise/02.jpg)
+
+## 同一份材料，三种检查方式
+
+| 作品 | 工具交回什么 | 作者可以怎样接着改 |
+| --- | --- | --- |
+| [长文](../assets/writing.png) | 当前章节、构建结果和审读意见。小改可做局部检查，大段改写可让审读模型通读全文 | 只改第一段的判断，保留原文中的日期与引用。分别检查公众号和 X 版式 |
+| [小红书图文](../assets/cards-tune.png) | 页面内容与预览。指定某页、选中文字块或调整字号后，可重新渲染 | 只缩短第二页导语，保留署名，逐页核对引文是否放得下 |
+| [产品宣传片](features.md#做一支产品宣传片) | 分镜、音频时长、字幕和导出检查。技术审片可提示黑帧、定格或静音等问题 | 改一句旁白，重新编排后续镜头并回看问题时间点。已录人声改词需要重新录制或合成 |
+
+以下用[书店随笔](bookshop.md)说明项目任务、工具结果与作者如何配合。
 
 ![项目级任务、模型选择、工具返回与作者审阅构成的执行循环](../assets/agent-loop.png)
 
@@ -48,6 +89,6 @@ Mochi 把任务交给模型时，也要决定模型能读哪些资料、能调�
 
 卡片需要逐页读图，文章需要检查目标平台的排版，视频需要完整播放并核对音轨。即使三种内容来自同一条线索，验收条件也各不相同。可对照[书店案例](bookshop.md)下载实际成品。
 
-本页描述执行设计。[版本实测](validation.md)列出实际运行的操作，未对每个模型服务做端到端对话测试。
+本页描述执行设计。[版本实测](validation.md)列出了实际运行的操作。[《地出》](../examples/earthrise/README.md)单独验证引文、保留句与卡片导出。模型调用和人工确认会随项目类型与接入方式变化。
 
-[Mochi 首页](../README.md)　/　**Harness** · [记忆](memory.md) · [爬虫](crawler.md) · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
+[Mochi 首页](../README.md)　/　**创作 Harness** · [记忆](memory.md) · [爬虫 Harness](crawler.md) · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)

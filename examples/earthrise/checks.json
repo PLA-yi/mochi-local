@@ -1,0 +1,52 @@
+{
+  "scope": "Mochi 本地模块实测。人工指定两份 NASA 档案、检查用摘录、中文文案与保留句。未调用外部模型。字符数包含页面附带信息，位置相对提取文本。",
+  "records": [
+    {
+      "title": "First Lunar Earthrise, Old and New - NASA Science",
+      "via": "直接抓取",
+      "extractedChars": 1502,
+      "sectionStart": 219,
+      "card": {
+        "q": "第一次从月球轨道拍到地球是什么时候？",
+        "answer": "1966 年，月球轨道器 1 号首次从月球轨道拍下地球。",
+        "tier": "官方一手",
+        "quote": "the first photo of Earth as seen from lunar orbit",
+        "sources": [
+          "https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/"
+        ],
+        "eventDate": "1966-08-23"
+      }
+    },
+    {
+      "title": "Apollo 8's Iconic Earthrise - NASA Science",
+      "via": "直接抓取",
+      "extractedChars": 1855,
+      "sectionStart": 120,
+      "card": {
+        "q": "1968 年这张《地出》对应的首次是什么？",
+        "answer": "阿波罗 8 号首次载人绕月，Bill Anders 在飞船上拍下这张照片。",
+        "tier": "官方一手",
+        "quote": "the first crewed spacecraft circumnavigated the Moon",
+        "sources": [
+          "https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/"
+        ],
+        "eventDate": "1968-12-24"
+      }
+    }
+  ],
+  "quoteCheck": {
+    "matchedSources": 2,
+    "wrongSource": "把第一段摘录的出处改成第二页",
+    "issue": "对应原文的已读部分没有这句原话"
+  },
+  "rewriteCheck": {
+    "keep": "1966 年，月球轨道器 1 号首次从月球轨道拍下地球。",
+    "original": "1966 年，月球轨道器 1 号首次从月球轨道拍下地球。\n\n两年后，阿波罗 8 号首次载人绕月，安德斯拍下彩色的《地出》。",
+    "edited": "两年后，安德斯拍下彩色的《地出》。",
+    "removed": [
+      "1966 年，月球轨道器 1 号首次从月球轨道拍下地球。"
+    ],
+    "correct": "1966 年，月球轨道器 1 号首次从月球轨道拍下地球。\n\n两年后，安德斯在首次载人绕月途中拍下彩色的《地出》。",
+    "preserved": []
+  }
+}

@@ -1,4 +1,4 @@
-[Mochi 首页](../README.md)　/　[Harness](harness.md) · [记忆](memory.md) · [爬虫](crawler.md) · **系统** · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
+[Mochi 首页](../README.md)　/　[创作 Harness](harness.md) · [记忆](memory.md) · [爬虫 Harness](crawler.md) · **系统** · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
 
 # 系统架构 · 一份作品从输入到导出
 
@@ -23,8 +23,14 @@ Mochi Local 是 macOS 上的本地优先创作平台。下图按职责划分组�
 
 1. 来源刷新把线索写入本地，全文索引和事件排序分别更新。
 2. 作者选择原文和创作形式。项目保留自己的正文、素材与本次约定。
-3. 需要 AI 时，[Harness](harness.md) 结合[作者记忆](memory.md)调用工具。资料出处和模型判断应分别核对。
+3. 需要 AI 时，[创作 Harness](harness.md) 结合[作者记忆](memory.md)调用工具。资料出处和模型判断应分别核对。
 4. 构建阶段按目标平台生成文件。正式发布前由作者检查标题、图注、版权、音轨和预览效果。
+
+### 两套 Harness 在哪里交接
+
+[爬虫 Harness](crawler.md)把查到的内容整理成项目可以回读的资料卡。作者可以检查原始链接、摘录、日期和证据范围。[创作 Harness](harness.md)根据本篇目标取用这些材料，把编辑、预览和检查结果交回模型。如果改稿时发现一句话缺少依据，仍可回查来源。
+
+在[《地出》案例](../examples/earthrise/README.md)中，网页记录区分了两次拍摄。写进文章时，一句明确的保留要求能保护关键日期。做成图文时，第二页和第三页各自标注照片来源与任务日期。
 
 ## 落盘与恢复
 
@@ -44,4 +50,4 @@ Mochi Local 是 macOS 上的本地优先创作平台。下图按职责划分组�
 
 手动编辑可以不配置模型。使用付费服务前请确认账号、计费和素材使用范围。公开反馈时请移除密钥、私人草稿和完整日志。
 
-[Mochi 首页](../README.md)　/　[Harness](harness.md) · [记忆](memory.md) · [爬虫](crawler.md) · **系统** · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
+[Mochi 首页](../README.md)　/　[创作 Harness](harness.md) · [记忆](memory.md) · [爬虫 Harness](crawler.md) · **系统** · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)

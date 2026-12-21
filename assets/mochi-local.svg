@@ -1,95 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="358" viewBox="0 0 1440 358" role="img" aria-labelledby="name desc">
-  <title id="name">Mochi Local</title>
-  <desc id="desc">AI creator studio for Mac. Mochi floats between a manuscript, a photograph and a play button.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="416" viewBox="0 0 1440 416" role="img" aria-labelledby="brand about">
+  <title id="brand">Mochi Local</title>
+  <desc id="about">爬虫 Harness 与创作 Harness。Mac 上的本地 AI 创作工作台。</desc>
   <defs>
-    <linearGradient id="field" x1="0" x2=".94" y2="1">
-      <stop stop-color="#f9f8ff"/><stop offset=".54" stop-color="#eeebff"/><stop offset="1" stop-color="#dfd9ff"/>
+    <linearGradient id="base" x1="0" y1=".18" x2="1" y2=".82">
+      <stop stop-color="#f7f8fc"/><stop offset=".44" stop-color="#f3f2ff"/><stop offset=".89" stop-color="#e2e0ff"/><stop offset="1" stop-color="#e2eaff"/>
     </linearGradient>
-    <radialGradient id="light"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-    <linearGradient id="ink" x1=".35" x2=".53" y2="1">
-      <stop stop-color="#a58aff"/><stop offset=".47" stop-color="#7d60fa"/><stop offset="1" stop-color="#6042e7"/>
+    <linearGradient id="night" x1="0" y1=".4" x2="1" y2=".61">
+      <stop stop-color="#171822"/><stop offset=".45" stop-color="#1f1e33"/><stop offset="1" stop-color="#332966"/>
     </linearGradient>
-    <linearGradient id="paper" x1=".42" x2=".47" y2="1">
-      <stop stop-color="#fff"/><stop offset="1" stop-color="#f6f4ff"/>
+    <linearGradient id="stream">
+      <stop stop-color="#8e78fe" stop-opacity="0"/><stop offset=".18" stop-color="#ada2fb"/><stop offset=".55" stop-color="#7960fc"/><stop offset="1" stop-color="#7e73ee"/>
     </linearGradient>
-    <linearGradient id="sky" x1=".22" x2=".75" y2="1">
-      <stop stop-color="#c7bcff"/><stop offset="1" stop-color="#fff2e6"/>
+    <radialGradient id="air"><stop stop-color="white" stop-opacity=".98"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <radialGradient id="shade"><stop stop-color="#4320a9" stop-opacity=".42"/><stop offset="1" stop-color="#4320a9" stop-opacity="0"/></radialGradient>
+    <radialGradient id="jelly" cx=".35" cy=".11" r=".95">
+      <stop stop-color="#c2b6ff"/><stop offset=".25" stop-color="#a18bff"/><stop offset=".62" stop-color="#7e5cfa"/><stop offset=".9" stop-color="#603ce1"/><stop offset="1" stop-color="#7956ff"/>
+    </radialGradient>
+    <linearGradient id="rim" x1=".18" x2=".69" y1="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".96"/><stop offset=".49" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#c7aaff" stop-opacity=".34"/>
     </linearGradient>
-    <linearGradient id="gold" x1=".2" x2=".66" y2="1">
-      <stop stop-color="#ffe19a"/><stop offset="1" stop-color="#ffb452"/>
-    </linearGradient>
-    <filter id="paperShade" x="-60%" y="-50%" width="220%" height="245%" color-interpolation-filters="sRGB">
-      <feDropShadow dx="0" dy="11" stdDeviation="12" flood-color="#34227c" flood-opacity=".13"/>
-    </filter>
-    <filter id="blur" x="-60%" y="-150%" width="220%" height="400%">
-      <feGaussianBlur stdDeviation="9"/>
-    </filter>
-    <clipPath id="round"><rect width="1440" height="358" rx="32"/></clipPath>
-    <clipPath id="photo"><rect x="14" y="14" width="144" height="103" rx="12"/></clipPath>
-    <path id="spark" d="M0-24C3-8 6-4 21 0C6 3 3 8 0 24C-3 8-6 3-21 0C-6-4-3-8 0-24Z"/>
+    <clipPath id="mask"><rect width="1440" height="416" rx="32"/></clipPath>
     <style>
-      .title{font:710 106px -apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif;letter-spacing:-2.4px;fill:#201d37}
-      .subtitle{font:500 32px -apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif;letter-spacing:0px;fill:#5a5478}
-      .local{fill:#6747df}
-      .night{opacity:0}
-      @media (prefers-color-scheme:dark){
-        .night{opacity:1}.title{fill:#faf9ff}.local{fill:#b29bff}.subtitle{fill:#c4bedb}
+      text{font-family:-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif}
+      .name{fill:#19192c;font-weight:680;font-size:112px;letter-spacing:-3.2px}
+      .local{fill:#6447de;font-weight:520}
+      .pair{fill:#3f415a;font-size:39px;font-weight:520;letter-spacing:0px}
+      .meta{font:500 21px Menlo,monospace;letter-spacing:2.8px;fill:#646583}
+      .dark{opacity:0}.air{opacity:.96}.ribbon{opacity:.54}
+      @media(prefers-color-scheme:dark){
+        .name{fill:#faf9ff}.local{fill:#b9aaff}.pair{fill:#dedcf8}.meta{fill:#abaaCE}
+        .dark{opacity:1}.air{opacity:.12}.ribbon{opacity:.43}
       }
-      @keyframes breathe{0%,100%{transform:translateY(0)}46%{transform:translateY(-9px)}}
-      @keyframes blink{0%,39%,43%,100%{transform:scaleY(1)}41%{transform:scaleY(.18)}}
-      @keyframes glint{0%,100%{transform:scale(.88)}50%{transform:scale(1.14)}}
-      @keyframes peek{0%,22%,100%{transform:translateX(0)}38%,55%{transform:translateX(-9px)}70%,84%{transform:translateX(7px)}}
-      @media (prefers-reduced-motion:no-preference){
-        .mochi{animation:breathe 4.8s ease-in-out infinite}
-        .eyes{animation:blink 5.7s ease-in-out infinite}
-        .gaze{animation:peek 9.6s ease-in-out infinite}
-        .shine{animation:glint 4.8s ease-in-out infinite}
+      @keyframes breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+      @keyframes blink{0%,50%,54%,100%{transform:scaleY(1)}52%{transform:scaleY(.14)}}
+      @keyframes glance{0%,24%,100%{transform:translateX(0)}38%,61%{transform:translateX(-10px)}77%,83%{transform:translateX(7px)}}
+      @keyframes move{from{stroke-dashoffset:0}to{stroke-dashoffset:-1300}}
+      @media(prefers-reduced-motion:no-preference){
+        .blob{animation:breathe 5s ease-in-out infinite}
+        .eyes{animation:blink 6.7s ease-in-out infinite}
+        .gaze{animation:glance 11s ease-in-out infinite}
+        .point{animation:move 12s linear infinite}
       }
     </style>
   </defs>
-  <g clip-path="url(#round)">
-    <rect width="1440" height="358" fill="url(#field)"/>
-    <ellipse cx="1070" cy="182" rx="425" ry="296" fill="url(#light)" opacity=".94"/>
-    <rect class="night" width="1440" height="358" fill="#211e36"/>
-    <path d="M676 425C780-81 1410-6 1382 205C1354 429 786 392 806 182C822 11 1196-27 1473 91" stroke="#9d86f1" stroke-opacity=".22" stroke-width="1.7" fill="none"/>
-    <g transform="translate(87 0)">
-      <text x="-6" y="187" class="title">Mochi<tspan class="local" dx="26">Local</tspan></text>
-      <text y="248" class="subtitle">AI creator studio for Mac</text>
+  <g clip-path="url(#mask)">
+    <rect width="1440" height="416" fill="url(#base)"/>
+    <rect class="dark" width="1440" height="416" fill="url(#night)"/>
+    <ellipse cx="1030" cy="186" rx="388" ry="298" fill="url(#air)" class="air"/>
+    <g fill="none" stroke="url(#stream)" stroke-width="1.35" class="ribbon">
+    <path d="M485 382 C752 592 779 -82 1076 187 S1426 25 1600 -203"/>
+    <path d="M485 386 C752 577 779 -68 1076 189 S1426 44 1600 -178"/>
+    <path d="M485 390 C752 562 779 -54 1076 191 S1426 63 1600 -153"/>
+    <path d="M485 394 C752 547 779 -40 1076 193 S1426 82 1600 -128"/>
+    <path d="M485 398 C752 532 779 -26 1076 195 S1426 101 1600 -103"/>
+    <path d="M485 402 C752 517 779 -12 1076 197 S1426 120 1600 -78"/>
+    <path d="M485 406 C752 502 779 2 1076 199 S1426 139 1600 -53"/>
+    <path d="M485 410 C752 487 779 16 1076 201 S1426 158 1600 -28"/>
+    <path d="M485 414 C752 472 779 30 1076 203 S1426 177 1600 -3"/>
+    <path d="M485 418 C752 457 779 44 1076 205 S1426 196 1600 22"/>
+    <path d="M485 422 C752 442 779 58 1076 207 S1426 215 1600 47"/>
+    <path d="M485 426 C752 427 779 72 1076 209 S1426 234 1600 72"/>
+    <path d="M485 430 C752 412 779 86 1076 211 S1426 253 1600 97"/>
+    <path d="M485 434 C752 397 779 100 1076 213 S1426 272 1600 122"/>
+    <path d="M485 438 C752 382 779 114 1076 215 S1426 291 1600 147"/>
+    <path d="M485 442 C752 367 779 128 1076 217 S1426 310 1600 172"/>
+    <path d="M485 446 C752 352 779 142 1076 219 S1426 329 1600 197"/>
+    <path d="M485 450 C752 337 779 156 1076 221 S1426 348 1600 222"/>
+    <path d="M485 454 C752 322 779 170 1076 223 S1426 367 1600 247"/>
+    <path d="M485 458 C752 307 779 184 1076 225 S1426 386 1600 272"/>
+    <path d="M485 462 C752 292 779 198 1076 227 S1426 405 1600 297"/>
+    <path d="M485 466 C752 277 779 212 1076 229 S1426 424 1600 322"/>
+    <path d="M485 470 C752 262 779 226 1076 231 S1426 443 1600 347"/>
     </g>
-    <g transform="translate(781 116) rotate(-13 82 90)" filter="url(#paperShade)">
-      <rect y="5" width="168" height="176" rx="20" fill="#ddd5ff"/>
-      <rect width="168" height="176" rx="20" fill="url(#paper)"/>
-      <rect x="22" y="30" width="73" height="13" rx="6.5" fill="#6650dc"/>
-      <path d="M26 66H135M26 88H119M26 110H131M26 132H74" fill="none" stroke="#d4cdef" stroke-linecap="round" stroke-width="8"/>
+    <path d="M532 411C747 433 793 61 1072 196S1426 235 1600 55" fill="none" stroke="white" stroke-width="3" opacity=".86"/>
+    <g stroke="#8b72ff" fill="none" stroke-dasharray=".1 324.9" stroke-width="11" stroke-linecap="round" class="point">
+      <path d="M532 411C747 433 793 61 1072 196S1426 235 1600 55"/>
     </g>
-    <g transform="translate(1158 72) rotate(13 84 75)" filter="url(#paperShade)">
-      <rect y="5" width="172" height="145" rx="19" fill="#ddd5ff"/>
-      <rect width="172" height="145" rx="19" fill="url(#paper)"/>
-      <g clip-path="url(#photo)">
-        <rect width="172" height="125" fill="url(#sky)"/>
-        <circle cx="114" cy="46" r="18" fill="#fff9dc"/>
-        <path d="M0 106Q48 35 88 77T179 92V125H0Z" fill="#9e8bf7"/>
-        <path d="M23 120Q92 131 128 83Q148 56 176 93V124Z" fill="#6853d9"/>
+    <g fill="none" stroke="#958be7" transform="rotate(-17 1060 211)">
+      <ellipse cx="1060" cy="211" rx="320" ry="143" opacity=".74" stroke-width="1.35"/>
+      <ellipse cx="1060" cy="211" rx="361" ry="182" stroke-dasharray="2 10" stroke-width="2" opacity=".7"/>
+      <circle cx="1310" cy="122" r="8" fill="#fbfbff" stroke-width="4" stroke="#927aff"/>
+    </g>
+    <ellipse cx="1068" cy="347" rx="225" ry="22" fill="url(#shade)"/>
+    <g class="blob">
+      <path fill="url(#jelly)" stroke="url(#rim)" stroke-width="3" d="M876 279C889 213 914 166 983 136C1053 106 1033 57 1071 57C1107 57 1096 110 1152 136C1215 165 1246 214 1257 274C1269 332 1195 330 1145 328Q1061 324 984 328C921 332 865 329 876 279Z"/>
+      <g transform="translate(1047 230)">
+        <g class="gaze"><g class="eyes" fill="#1b124b">
+          <rect x="-56" y="-31" width="22" height="62" rx="11"/><rect x="31" y="-31" width="22" height="62" rx="11"/>
+        </g></g>
       </g>
     </g>
-    <ellipse cx="1050" cy="301" rx="165" ry="10" fill="#392897" opacity=".2" filter="url(#blur)"/>
-    <g transform="translate(1051 296)">
-      <g class="mochi">
-        <path d="M-163-29C-155-79-142-126-81-160C-52-176-35-175-20-214C-12-235-6-245 10-245C32-245 35-220 48-199C62-175 96-169 122-141C148-113 160-73 167-29C172 1 131 1 101 1C59 1 33-3-2-3S-72 1-113 0Q-170 0-163-29Z" fill="url(#ink)"/>
-        <g transform="translate(-10 -97)">
-          <g class="gaze"><g class="eyes" fill="#211848">
-            <rect x="-49" y="-28" width="19" height="56" rx="9.5"/>
-            <rect x="30" y="-28" width="19" height="56" rx="9.5"/>
-          </g></g>
-        </g>
-      </g>
+    <g transform="translate(80 0)">
+      <text x="5" y="103" class="meta">AI CREATION STUDIO FOR MAC</text>
+      <text x="0" y="229" class="name">Mochi <tspan class="local" dx="12">Local</tspan></text>
+      <text x="4" y="314" class="pair">爬虫 Harness<tspan fill="#9889e8" dx="18">×</tspan><tspan dx="18">创作 Harness</tspan></text>
     </g>
-    <g transform="translate(1229 257) rotate(8)" filter="url(#paperShade)">
-      <rect x="-51" y="-36" width="102" height="80" rx="25" fill="#e79642"/>
-      <rect x="-51" y="-41" width="102" height="80" rx="25" fill="url(#gold)"/>
-      <path d="M-10-19Q-15-22-15-15V13Q-15 20-9 17L16 2Q21-1 16-4Z" fill="#392652"/>
-    </g>
-    <g transform="translate(925 68)"><use href="#spark" class="shine" fill="#ffb949"/></g>
-    <g transform="translate(1339 228) scale(.53)"><use href="#spark" fill="#9579ff"/></g>
   </g>
 </svg>

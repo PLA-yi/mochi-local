@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/mochi-local.svg" width="100%" alt="Mochi Local · Mac 上的 AI 创作工作台">
+  <img src="assets/mochi-local.svg" width="100%" alt="Mochi Local · 爬虫 Harness 与创作 Harness">
 </p>
 
-<p align="center"><strong>Mochi Local</strong> 帮你核对原文，把一个选题做成文章、小红书图文和视频。</p>
+<p align="center"><strong>Mochi Local</strong> 帮你核对原文，把选题做成文章、小红书图文和视频。</p>
 
 <p align="center">
   <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg"><img src="assets/desktop-zh.svg" width="234" alt="下载桌面版 · DMG · macOS 13+"></a>
@@ -12,6 +12,59 @@
 <p align="center">
   Apple 芯片 · <a href="https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0">v0.2.0</a> · <a href="docs/installation.md">安装说明</a> · <a href="README.en.md">English</a>
 </p>
+
+<a id="crawler"></a>
+
+## 01　爬虫 Harness
+
+**搜什么、查多深、何时停，由 Mochi 判断。** 它可以从本地全文库找到线索，沿引用读回原文，也可以换一种语言找反例。启用模型分工后，遇到会改变结论的分歧，还能请主模型研判一轮或持续深研。
+
+<p align="center">
+<a href="docs/crawler.md">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/crawler-zh-small.svg">
+    <img src="assets/crawler-zh.svg" width="100%" alt="爬虫 Harness 从本地全文库、公开网页、论文和原帖取证，按需补查，保留出处、分歧和适用范围。">
+  </picture>
+</a>
+</p>
+
+**阿波罗 8 号的《地出》，是从月球轨道拍到的第一张地球照片吗？** 两份 NASA 档案里的「首次」，说的是两件事。
+
+- **[1966 年 8 月 23 日](https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/)**　月球轨道器 1 号首次**从月球轨道拍下地球**。
+- **[1968 年 12 月 24 日](https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/)**　比尔·安德斯在**首次载人绕月**任务中拍下彩色的《地出》。
+
+我们把第一条摘录的出处故意换成第二页。Mochi 提示「对应原文的已读部分没有这句原话」。[查看检查记录](examples/earthrise/checks.json)
+
+[**深入爬虫 Harness →**](docs/crawler.md)　[补读实测](docs/validation.md#一次来源抽样)
+
+<a id="harness"></a>
+
+## 02　创作 Harness
+
+**把资料和要求交给 Mochi，随时接手修改。** 它能回查原文和作者偏好，根据审读意见改一段正文，或看过预览后只调整一页图文。剪产品片时，改一句旁白，后面的镜头和字幕会跟着调整。你可以中途补充要求，也可以撤销已记录的文件修改。
+
+<p align="center">
+<a href="docs/harness.md">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/creative-zh-small.svg">
+    <img src="assets/creative-zh.svg" width="100%" alt="创作 Harness 按需读取资料卡、作者记忆和本篇要求，编辑后根据长文审读、逐页预览或成片检查结果局部返修。">
+  </picture>
+</a>
+</p>
+
+**用三张图讲清两个「首次」。** 封面用安德斯的彩色照片提问，第二页翻回 1966 年的黑白地球，最后一页揭晓两年后这次拍摄的特别之处。
+
+<p align="center">
+  <a href="examples/earthrise/01.jpg"><img width="32%" src="examples/earthrise/01.jpg" alt="封面。地出，从月球轨道看地球，谁按下了第一次快门？"></a>
+  <a href="examples/earthrise/02.jpg"><img width="32%" src="examples/earthrise/02.jpg" alt="1966 年，月球轨道器 1 号拍下地球。"></a>
+  <a href="examples/earthrise/03.jpg"><img width="32%" src="examples/earthrise/03.jpg" alt="1968 年，阿波罗 8 号首次载人绕月。"></a>
+</p>
+
+我们指定档案、文案和版式，由 Mochi 读取网页、核对引文并渲染三页图文。另一次改稿检查中，Mochi 检出了被删掉的 1966 年原句。两项测试均未调用外部模型。[查看测试与影像署名](examples/earthrise/README.md)
+
+[**深入创作 Harness →**](docs/harness.md)　[试试这份简报](examples/earthrise/README.md#自己试一次)
+
+## 一个选题，三种成品
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4">
@@ -25,12 +78,6 @@
 <p align="center">
   <a href="https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/bookshop/bookshop.mp4"><strong>有声原片 12 秒</strong></a> · <a href="docs/bookshop.md">制作手记</a> · <a href="docs/features.md">功能地图</a>
 </p>
-
-> **安装前请读**　两个版本均在 Mac 本地运行，作品与设置分开保存。安装包未经 Apple 公证，请先[核对来源与文件校验值](docs/installation.md)。升级前请备份作品并退出旧版。
-
-**[v0.2.0 新功能](https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0)**　用截图和旁白[制作产品宣传片](docs/features.md#做一支产品宣传片)。改一句台词，后面的镜头、声音和字幕会跟着调整。
-
-## 一个选题，三种成品
 
 > 周六下午，我走进街角那家书店，本来只想买一本地图。出来的时候，手里却多了一本关于海鸟的书。
 
@@ -56,6 +103,10 @@
 
 ## 下载与首次启动
 
+> **安装前请读**　两个版本均在 Mac 本地运行，作品与设置分开保存。安装包未经 Apple 公证，请先[核对来源与文件校验值](docs/installation.md)。升级前请备份作品并退出旧版。
+
+**[v0.2.0 新功能](https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0)**　用截图和旁白[制作产品宣传片](docs/features.md#做一支产品宣传片)。改一句台词，后面的镜头、声音和字幕会跟着调整。
+
 | 版本 | 适用系统 | 启动方式 | 校验 |
 | --- | --- | --- | --- |
 | [Mac 桌面版 · 148 MB](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg) | Apple 芯片，macOS 13+ | 打开 DMG，拖入「应用程序」 | [SHA-256](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg.sha256) |
@@ -67,11 +118,10 @@
 
 ## Mochi 怎么工作
 
-展开查看架构图和实例，也可以直接读 [Agent Harness](docs/harness.md) · [记忆系统](docs/memory.md) · [爬虫](docs/crawler.md) · [系统架构](docs/architecture.md)。
+展开查看架构图和实例，也可以直接读 [爬虫 Harness](docs/crawler.md) · [创作 Harness](docs/harness.md) · [记忆系统](docs/memory.md) · [系统架构](docs/architecture.md)。
 
-<a id="harness"></a>
 <details>
-<summary><strong>01　创作助手如何理解要求、修改作品和撤销操作</strong></summary>
+<summary><strong>创作助手如何理解要求、修改作品和撤销操作</strong></summary>
 
 **“把这篇书店随笔改成四张小红书卡片，保留手写推荐卡的原话。”** 这句话里有目标、素材和一条不能改的约束。Mochi 负责把它们交给模型，并让模型拿到每次工具执行的结果。
 
@@ -87,7 +137,7 @@
 
 <a id="memory"></a>
 <details>
-<summary><strong>02　记忆如何区分长期偏好与本篇要求</strong></summary>
+<summary><strong>记忆如何区分长期偏好与本篇要求</strong></summary>
 
 **“我的卡片每页只讲一件事”** 可以跨作品复用。**“这次只做四页”** 留在当前项目。两条要求进入下一次创作的方式不同。
 
@@ -101,9 +151,8 @@
 
 </details>
 
-<a id="crawler"></a>
 <details>
-<summary><strong>03　爬虫如何从标题找到正文，生成选题推荐</strong></summary>
+<summary><strong>爬虫如何从标题找到正文，生成选题推荐</strong></summary>
 
 **同一条资讯有三种进度。** 来源返回了标题，正文可能还在队列里，选题推荐则还要经过聚合和筛选。把三者分开，才能判断问题出在哪一步。
 
@@ -121,7 +170,7 @@
 
 <a id="system"></a>
 <details>
-<summary><strong>04　哪些数据留在 Mac，哪些会发给服务商</strong></summary>
+<summary><strong>哪些数据留在 Mac，哪些会发给服务商</strong></summary>
 
 ![系统架构图。Electron 界面与命令行共用本地工作台。作品、素材、设置与索引保存在本机，按需连接公开信息源、模型和下载服务。](assets/system-map.png)
 

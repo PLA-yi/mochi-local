@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="576" viewBox="0 0 950 288" role="img" aria-labelledby="name">
+  <title id="name">Source notes · Author memory · Project brief → Edit &amp; preview / Revise a detail → Article review · Card previews · Video checks</title>
+  <defs>
+    <radialGradient id="halo"><stop stop-color="#229c94" stop-opacity=".25"/><stop offset="1" stop-color="#229c94" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gem" x1="0" y1="0" x2=".76" y2="1"><stop stop-color="#b7a3ff"/><stop offset=".52" stop-color="#886bf9"/><stop offset="1" stop-color="#6041e9"/></linearGradient>
+    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".92" fill="#229c94" opacity=".24"/></pattern>
+    <style>
+      text{font-family:-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif}
+      .paper{fill:#f0f6f5}.label{font-size:20.5px;fill:#25283c;font-weight:510}
+      .glyph,.edge,.signal,.loop{stroke:#186e75;stroke-width:1.7px;stroke-linecap:round;stroke-linejoin:round;fill:none}
+      .edge{opacity:.32;stroke-width:1.5px}
+      .signal{stroke-width:5px;stroke-dasharray:.1 99.9;stroke-dashoffset:-50}
+      .s0{stroke-dashoffset:-31}.s2{stroke-dashoffset:-72}
+      .core{fill:#fff;stroke:#229c94;stroke-opacity:.32;stroke-width:1.4}
+      .middle{fill:#222338;font-size:19px;font-weight:635}
+      .label2{fill:#186e75;font-size:17px;font-weight:530}
+      .loop{stroke-width:1.55px;opacity:.92}
+      @media(prefers-color-scheme:dark){
+        .paper{fill:#122328}.label,.middle{fill:#f2f2ff}.glyph,.signal,.edge,.loop{stroke:#87e2d4}
+        .core{fill:#16373b;stroke:#87e2d4}.label2{fill:#87e2d4}
+      }
+      @keyframes travel{0%{stroke-dashoffset:0;opacity:0}10%,82%{opacity:1}100%{stroke-dashoffset:-100;opacity:0}}
+      @media(prefers-reduced-motion:no-preference){
+        .signal{animation:travel 5.4s ease-in-out infinite}.s0{animation-delay:-3.6s}.s1{animation-delay:-1.8s}
+        .out.s0{animation-delay:-.9s}.out.s1{animation-delay:-4.5s}.out.s2{animation-delay:-2.7s}
+      }
+    </style>
+  </defs>
+  <rect width="950" height="288" rx="22" class="paper"/>
+  <rect x="265" y="11" width="420" height="266" fill="url(#dots)"/>
+  <ellipse cx="475" cy="144" rx="197" ry="144" fill="url(#halo)"/>
+  <g>
+    <path d="M255 62 C321 62 326 144 398 144" class="edge"/>
+    <path d="M255 62 C321 62 326 144 398 144" class="signal in s0" pathLength="100"/>
+    <path d="M255 144 C321 144 326 144 398 144" class="edge"/>
+    <path d="M255 144 C321 144 326 144 398 144" class="signal in s1" pathLength="100"/>
+    <path d="M255 226 C321 226 326 144 398 144" class="edge"/>
+    <path d="M255 226 C321 226 326 144 398 144" class="signal in s2" pathLength="100"/>
+    <path d="M552 144 C616 144 615 62 689 62" class="edge"/>
+    <path d="M552 144 C616 144 615 62 689 62" class="signal out s0" pathLength="100"/>
+    <path d="M552 144 C616 144 615 144 689 144" class="edge"/>
+    <path d="M552 144 C616 144 615 144 689 144" class="signal out s1" pathLength="100"/>
+    <path d="M552 144 C616 144 615 226 689 226" class="edge"/>
+    <path d="M552 144 C616 144 615 226 689 226" class="signal out s2" pathLength="100"/>
+  </g>
+  <g transform="translate(475 144)" text-anchor="middle">
+    <circle r="78" class="core"/>
+    <path class="loop" d="M-65 76 A100 100 0 1 1 65 76 M76 76H65V65"/>
+    <text y="104" class="label2">Revise a detail</text>
+    <g transform="translate(0 -24)">
+      <path fill="url(#gem)" d="M-34 12Q-31-5-17-11C-3-17-7-26 1-26C8-26 6-17 17-11Q32-4 34 12C36 24 24 20 0 20S-37 24-34 12"/>
+      <path stroke="#1a1a3d" stroke-linecap="round" stroke-width="4.5" d="M-9 0v10M7 0v10"/>
+    </g>
+    <text y="35" class="middle">Edit &amp; preview</text>
+  </g>
+  <g transform="translate(44 62)">
+    <g class="glyph" transform="translate(5 -14) scale(1.16)"><path d="M5 3h14v19l-7-5-7 5z"/></g>
+    <text class="label" x="49" y="8">Source notes</text>
+  </g>
+  <g transform="translate(44 144)">
+    <g class="glyph" transform="translate(5 -14) scale(1.16)"><path d="M5 3q3 0 7 2v16q-4-2-10-2V3h3zM12 5q5-2 10-2v16q-5 0-10 2"/></g>
+    <text class="label" x="49" y="8">Author memory</text>
+  </g>
+  <g transform="translate(44 226)">
+    <g class="glyph" transform="translate(5 -14) scale(1.16)"><path d="M3 7h4m5 0h9M3 17h9m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></g>
+    <text class="label" x="49" y="8">Project brief</text>
+  </g>
+  <g transform="translate(701 62)">
+    <g class="glyph" transform="translate(5 -14) scale(1.16)"><path d="M15 5l4 4M14 20h7M19.5 2.5l2 2q1 1-1 3l-12 12L2 22l2.5-6.5 12-12q2-2 3-1z"/></g>
+    <text class="label" x="49" y="8">Article review</text>
+  </g>
+  <g transform="translate(701 144)">
+    <g class="glyph" transform="translate(5 -14) scale(1.16)"><rect x="7" y="3" width="14" height="15" rx="2"/><path d="M3 8v11q0 3 3 3h11M7 13l4-4 5 5 2-2 3 3"/></g>
+    <text class="label" x="49" y="8">Card previews</text>
+  </g>
+  <g transform="translate(701 226)">
+    <g class="glyph" transform="translate(5 -14) scale(1.16)"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 8.5v7l6-3.5z"/></g>
+    <text class="label" x="49" y="8">Video checks</text>
+  </g>
+</svg>

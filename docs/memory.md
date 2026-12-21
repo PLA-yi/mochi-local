@@ -1,4 +1,4 @@
-[Mochi 首页](../README.md)　/　[Harness](harness.md) · **记忆** · [爬虫](crawler.md) · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
+[Mochi 首页](../README.md)　/　[创作 Harness](harness.md) · **记忆** · [爬虫 Harness](crawler.md) · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
 
 # 记忆系统 · 一条偏好怎样被写入、查找和修正
 
@@ -47,4 +47,4 @@
 
 **本地保存和模型使用**　记忆保存在本机。使用远程模型时，本轮选中的相关内容可能随请求发给服务商。避免把密钥、个人证件号或无关的客户资料写进偏好。
 
-[Mochi 首页](../README.md)　/　[Harness](harness.md) · **记忆** · [爬虫](crawler.md) · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
+[Mochi 首页](../README.md)　/　[创作 Harness](harness.md) · **记忆** · [爬虫 Harness](crawler.md) · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
