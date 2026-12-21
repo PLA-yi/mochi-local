@@ -2,13 +2,32 @@
 
 [返回首页](../README.md) · [所有版本](https://github.com/PLA-yi/mochi-local/releases)
 
-## 下载前
+## 选择下载方式
 
-- 适用机型为搭载 Apple 芯片的 Mac，应用声明的最低系统为 macOS 13。可在苹果菜单的「关于本机」中查看芯片和系统版本。
-- [下载 v0.1.0 安装包](https://github.com/PLA-yi/mochi-local/releases/download/v0.1.0/Mochi-Local-0.1.0-mac-arm64.dmg)（约 139 MB）。在 Releases 页面选择以 **.dmg** 结尾的文件。GitHub 自动生成的 Source code 压缩包只有这个仓库里的文档和展示素材。
-- AI 创作和远程搜索需要相应的模型或服务。部分封面、卡片和长文导出功能要用到 Google Chrome。视频工具在首次使用时单独安装。
+两种版本都在 Apple 芯片 Mac 上本地运行。GitHub 自动生成的 Source code 压缩包只含公开文档和展示素材。请使用下表中的下载链接。
 
-## 安装与校验
+| 使用方式 | 下载 | 系统要求 |
+| --- | --- | --- |
+| 在默认浏览器使用 | [网页版 ZIP，约 50 MB](https://github.com/PLA-yi/mochi-local/releases/download/web-v0.1.0/Mochi-Local-Web-0.1.0-mac-arm64.zip) | macOS 13.5 及以上 |
+| 在应用程序中打开 | [桌面版 DMG，约 139 MB](https://github.com/PLA-yi/mochi-local/releases/download/v0.1.0/Mochi-Local-0.1.0-mac-arm64.dmg) | macOS 13 及以上 |
+
+两个包均未经 Apple 公证。校验值可以检查文件完整性，无法确认开发者身份。遇到安全提示时，请先核实来源并阅读 [Apple 安全说明](https://support.apple.com/zh-cn/102445)。如果系统提示文件损坏或会损害电脑，请停止使用。
+
+## 一键启动网页版
+
+1. 将[网页版 ZIP](https://github.com/PLA-yi/mochi-local/releases/download/web-v0.1.0/Mochi-Local-Web-0.1.0-mac-arm64.zip) 与[校验文件](https://github.com/PLA-yi/mochi-local/releases/download/web-v0.1.0/Mochi-Local-Web-0.1.0-mac-arm64.zip.sha256)放在「下载」文件夹，打开终端运行下方命令。结果应显示 `OK`，校验失败请停止使用。
+2. 解压整个 ZIP，保留「启动 Mochi.command」和 `runtime` 文件夹的相对位置。双击 **启动 Mochi.command**，默认浏览器会打开本机工作台。包内自带 Node.js。
+3. 使用期间可以最小化终端窗口。若浏览器未打开，复制终端显示的地址到浏览器。重复双击也能重新打开页面。
+4. 任务完成后，在启动窗口中按 **Control + C** 停止服务。只关闭网页时后台服务会继续运行。
+
+```sh
+cd ~/Downloads
+shasum -a 256 -c Mochi-Local-Web-0.1.0-mac-arm64.zip.sha256
+```
+
+地址仅在本机可用。网页版与桌面版分别保存作品和设置。更新时先停止服务，再解压新版。需要 AI 时，点击左下角「配置 AI 模型」连接自己的账号或密钥。后台整理选题也可能使用模型额度。
+
+## 安装桌面版
 
 1. 下载 DMG 和[同版本校验文件](https://github.com/PLA-yi/mochi-local/releases/download/v0.1.0/Mochi-Local-0.1.0-mac-arm64.dmg.sha256)，将两者保存在「下载」文件夹中。
 2. 打开「终端」运行下面的命令。文件名后应显示 `OK`。如果校验失败，请停止安装，重新从本仓库下载。
@@ -19,9 +38,9 @@ cd ~/Downloads
 shasum -a 256 -c Mochi-Local-0.1.0-mac-arm64.dmg.sha256
 ```
 
-这个版本使用本地签名，未经 Apple 开发者 ID 签名和公证。校验和可用来比对文件内容，无法认证开发者身份。macOS 可能提示无法验证开发者。请阅读 [Apple 的安全说明](https://support.apple.com/zh-cn/102445)，确认来源可信后再决定是否打开。遇到“会损坏电脑”等警告，请停止安装。
-
 ## 第一次使用
+
+AI 创作和远程搜索需要连接相应的服务。部分封面、卡片和长文导出功能需要 Google Chrome。视频工具首次使用时单独下载。
 
 1. **收集信息**　在「设置 → 爬虫」选择信息源和检查频率，在选题广场看更新。也可以在首页输入问题或链接，直接开始调研。
 2. **决定做什么**　点「创作」，选择「小红书图文」「视频」或「文章」。已有文章也能从编辑器右上角转为小红书卡片或视频项目。
@@ -29,10 +48,12 @@ shasum -a 256 -c Mochi-Local-0.1.0-mac-arm64.dmg.sha256
 
 | 默认位置 | 保存内容 |
 | --- | --- |
+| `~/Documents/Mochi Web/` | 网页版作品及导出文件 |
+| `~/Library/Application Support/Mochi Web/data/` | 网页版设置、密钥、素材和索引 |
 | `~/Documents/Mochi Local/` | 作品、图片和导出文件 |
 | `~/Library/Application Support/Mochi Local/` | 应用设置、本地索引、服务配置和缓存 |
 
-升级前请备份作品。如果你在「文件」菜单中更改了目录，请以菜单里打开的文件夹为准。不要将数据目录、密钥、登录信息或私人草稿附在公开 Issue 中。
+升级前请备份作品。如果你在桌面版的「文件」菜单中更改了目录，请以菜单里打开的文件夹为准。不要将数据目录、密钥、登录信息或私人草稿附在公开 Issue 中。
 
 ## 常见问题
 
@@ -43,7 +64,7 @@ shasum -a 256 -c Mochi-Local-0.1.0-mac-arm64.dmg.sha256
 「Agent 推荐」只展示通过筛选的内容。可以切换到「最新」或「单篇原文」，放宽时间范围、清除筛选条件，再到「设置 → 爬虫」查看各个来源的更新状态。
 
 **资讯为什么只有标题或简介？**<br>
-订阅源可能只提供外链、视频或预览。可在「设置 → 爬虫」中查看最近检查状态，点击原链接阅读。AI 提炼需要先配置可用的模型。自动更新需要应用保持运行。
+订阅源可能只提供外链、视频或预览。可在「设置 → 爬虫」中查看最近检查状态，点击原链接阅读。AI 提炼需要先配置可用的模型。自动更新需要保持桌面应用或网页版的终端服务运行。
 
 **支持 Windows 或 Intel Mac 吗？**<br>
-v0.1.0 仅发布 Apple 芯片 Mac 的 arm64 安装包。
+目前两个版本都只支持搭载 Apple 芯片的 Mac。
