@@ -1,4 +1,4 @@
-[Mochi 首页](../../README.md)　/　[爬虫 Harness](../../docs/crawler.md) · [创作 Harness](../../docs/harness.md) · **地出** · [书店](../../docs/bookshop.md) · [English](#english)
+[Mochi 首页](../../README.md)　/　[爬虫 Harness](../../docs/crawler.md) · [创作 Harness](../../docs/harness.md) · [特效剪辑 Harness](../../docs/film.md) · **地出** · [书店](../../docs/bookshop.md) · [English](#english)
 
 # 《地出》之前，谁先拍到了地球？
 
@@ -37,6 +37,34 @@
 
 [查看两次检查的输入和返回值](checks.json) · [了解整段重写时如何保留原稿](../../docs/harness.md#改写时保留关键句)
 
+## 做成短片
+
+同样两张照片，又做成了一条 21 秒的短片。没有配音，静音也看得懂。
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/earthrise/earthrise.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="../../assets/earthrise-still-zh.webp">
+      <img src="../../assets/earthrise-zh.webp" width="100%" alt="《地出》短片。点击打开 21 秒有声原片。">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><a href="https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/earthrise/earthrise.mp4">有声原片</a> · <a href="https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/earthrise/earthrise-en.mp4">英文版</a> · <a href="../../assets/film-studio.webp">剪辑台里的工程</a></p>
+
+| 时间 | 画面 | 为什么这么剪 |
+| --- | --- | --- |
+| 0:00–0:04 | 地球从月面后面升起，标题压在黑色天空里 | 月面和地球从同一张照片里分成两层，才有先后 |
+| 0:04–0:06 | 胶片往回倒，颜色一路褪掉，1968 滚回 1966 | 不用读字，也知道时间在往回走 |
+| 0:06–0:10 | 1966 年的照片按竖条一条条扫出来 | 月球轨道器 1 号[在天上冲洗胶片、扫描，再传回地面](https://science.nasa.gov/mission/lunar-orbiter-1/)，照片就是一条条接起来的 |
+| 0:10–0:15 | 两句档案原文上下排开，荧光笔划过两个词 | 两句话很像，只有 first photo 和 first crewed 不同 |
+| 0:15–0:18 | 两张照片并排，右边那张慢慢有了颜色 | 先一样，再不一样，差别自己就看出来了 |
+| 0:18–0:21 | 切到纯黑，两个地球走到一起 | 前后两镜里地球的位置一致，切过去不跳 |
+
+**怎么做的。** 素材是上面三张图里的照片局部。分镜和六个镜头的画面代码由 Claude 事先写好，经本机测试接口交给 Mochi 0.3.0。排时间、混配乐和音效、量版面、审片和导出都由 Mochi 完成，运行时没有调用外部模型。[量到了什么](../../docs/validation.md#地出短片走完一整轮) · [这套机制怎么运转](../../docs/film.md)
+
+第一版把 1966 年写成「第一次拍到地球」。这不对，在那之前，火箭和卫星已经从太空拍过地球。成片里改成了「第一次从月球轨道拍到地球」。
+
 ## 自己试一次
 
 把下面的问题连同两份档案链接发给首页助手。使用联网和模型服务时，先检查你的服务设置与费用。
@@ -63,13 +91,16 @@ https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/
 
 - 封面及第三张采用 [NASA / Bill Anders，Apollo 8’s Iconic Earthrise](https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/)，第三张为局部。
 - 第二张采用 [NASA / Ames Research Center / Lunar Orbiter Image Recovery Project，First Lunar Earthrise, Old and New](https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/) 的修复图局部。
-- 影像用于说明两次任务，版式和中文说明由本案例制作。NASA 未参与制作或推荐 Mochi。
+- 短片用的是同样两张照片的局部。
+- 影像用于说明两次任务，版式、动画和中文说明由本案例制作。NASA 未参与制作或推荐 Mochi。
 
 ## English
 
 **Two different firsts.** [Lunar Orbiter 1](https://science.nasa.gov/resource/first-lunar-earthrise-old-and-new/) photographed Earth from lunar orbit in 1966. [Bill Anders](https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/) took the famous color photograph two years later on the first crewed mission to orbit the Moon.
 
 We supplied the URLs, excerpts, copy and layout. Mochi retrieved both pages. A deliberately swapped source failed the passage check. In a separate article test, the rewrite checker detected a missing sentence about 1966 and cleared the warning when it was restored. Mochi rendered three 1440 × 1920 JPEGs. The exercise did not test autonomous discovery or use an external model.
+
+**The film.** The same two photographs became a [21-second film](https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/earthrise/earthrise-en.mp4) with no voice-over. Claude wrote the storyboard and the code for all six shots in advance. Mochi 0.3.0 timed the shots, mixed the music and effects, measured the layout, reviewed the cut and exported it, without calling an external model. The strip-by-strip reveal follows how Lunar Orbiter 1 [developed, scanned and sent back](https://science.nasa.gov/mission/lunar-orbiter-1/) its film.
 
 [Check data](checks.json) · [English home](../../README.en.md)
 

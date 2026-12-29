@@ -1,10 +1,10 @@
-[Mochi 首页](../README.md)　/　[创作 Harness](harness.md) · [记忆](memory.md) · [爬虫 Harness](crawler.md) · **系统** · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
+[Mochi 首页](../README.md)　/　[爬虫 Harness](crawler.md) · [创作 Harness](harness.md) · [特效剪辑 Harness](film.md) · [记忆](memory.md) · **系统** · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
 
 # 系统架构 · 一份作品从输入到导出
 
 Mochi Local 是在自己电脑上运行的创作平台，界面在默认浏览器里打开。下图按职责划分组件。部分组件共用一个进程，图中的模块边界不代表独立部署的服务。
 
-![本机界面、工作台、作品目录与外部服务之间的边界](../assets/system-map-web.png)
+<p align="center"><picture><source media="(max-width: 600px)" srcset="../assets/flow-system-zh-small.svg"><img src="../assets/flow-system-zh.svg" width="100%" alt="浏览器界面和命令行连着本机工作台，工作台里是爬虫、创作、特效剪辑三个 Harness。作品和应用数据存在本机，按需连接外部服务。"></picture></p>
 
 ## 运行方式
 
@@ -19,18 +19,18 @@ Mochi Local 是在自己电脑上运行的创作平台，界面在默认浏览�
 
 ## 一条线索如何成为作品
 
-![从信息聚合和选题，经项目上下文与工具，输出公众号、X、小红书及视频](../assets/creator-harness.png)
+<p align="center"><picture><source media="(max-width: 600px)" srcset="../assets/flow-works-zh-small.svg"><img src="../assets/flow-works-zh.svg" width="100%" alt="问题和来源交给爬虫 Harness，查实后存成资料卡。创作 Harness 写长文、做图文，特效剪辑 Harness 做短片。缺依据时回去再查。"></picture></p>
 
 1. 来源刷新把线索写入本地，全文索引和事件排序分别更新。
 2. 作者选择原文和创作形式。项目保留自己的正文、素材与本次约定。
 3. 需要 AI 时，[创作 Harness](harness.md) 结合[作者记忆](memory.md)调用工具。资料出处和模型判断应分别核对。
 4. 构建阶段按目标平台生成文件。正式发布前由作者检查标题、图注、版权、音轨和预览效果。
 
-### 两套 Harness 在哪里交接
+### 三个 Harness 在哪里交接
 
-[爬虫 Harness](crawler.md)把查到的内容整理成项目可以回读的资料卡。作者可以检查原始链接、摘录、日期和证据范围。[创作 Harness](harness.md)根据本篇目标取用这些材料，把编辑、预览和检查结果交回模型。如果改稿时发现一句话缺少依据，仍可回查来源。
+[爬虫 Harness](crawler.md)把查到的内容整理成项目可以回读的资料卡。作者可以检查原始链接、摘录、日期和证据范围。[创作 Harness](harness.md)根据本篇目标取用这些材料，把编辑、预览和检查结果交回模型。如果改稿时发现一句话缺少依据，仍可回查来源。从文章做视频时，正文、配图和资料卡一起带进视频工程，[特效剪辑 Harness](film.md)从同一份材料里写分镜。
 
-在[《地出》案例](../examples/earthrise/README.md)中，网页记录区分了两次拍摄。写进文章时，一句明确的保留要求能保护关键日期。做成图文时，第二页和第三页各自标注照片来源与任务日期。
+在[《地出》案例](../examples/earthrise/README.md)中，网页记录区分了两次拍摄。写进文章时，一句明确的保留要求能保护关键日期。做成图文时，第二页和第三页各自标注照片来源与任务日期。做成短片时，两句档案原文并排，只划出不同的两个词。
 
 ## 落盘与恢复
 
@@ -50,4 +50,4 @@ Mochi Local 是在自己电脑上运行的创作平台，界面在默认浏览�
 
 手动编辑可以不配置模型。使用付费服务前请确认账号、计费和素材使用范围。公开反馈时请移除密钥、私人草稿和完整日志。
 
-[Mochi 首页](../README.md)　/　[创作 Harness](harness.md) · [记忆](memory.md) · [爬虫 Harness](crawler.md) · **系统** · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)
+[Mochi 首页](../README.md)　/　[爬虫 Harness](crawler.md) · [创作 Harness](harness.md) · [特效剪辑 Harness](film.md) · [记忆](memory.md) · **系统** · [功能](features.md) · [案例](bookshop.md) · [实测](validation.md) · [安装](installation.md)

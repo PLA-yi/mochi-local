@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 288 324" width="288" height="324" role="img" aria-label="爬虫 Harness。找到原文，逐字核对引文，证据不够就换个找法">
+<style>:root{--bg:#f8f8fa;--border:#ececf1;--ink:#1f1e24;--ink-soft:#6c6876;--sub:#5d5a67;--muted:#8b8797;--paper:#fff;--paper-back:#f2f0f7;--line:#d5d0e0;--line-soft:#e8e5f0;--accent:#7654d6;--accent-dark:#5b3cb5;--accent-soft:#efeafc;--shadow:rgba(31,30,36,.07);--glass:rgba(255,255,255,.12);--print-bg:#f4f1fa;--wood:#efe1cc;--ferrule:#cfcad9;--screen:#211d33;--moon:#8d8899;--moon2:#6f6a7e;--sky:#c9bbff}
+@media(prefers-color-scheme:dark){:root{--bg:#17171c;--border:#292932;--ink:#f2f0f6;--ink-soft:#bab6c7;--sub:#aeaab9;--muted:#8f8b9c;--paper:#302e3b;--paper-back:#22212b;--line:#575468;--line-soft:#454252;--accent:#a589f4;--accent-dark:#8668de;--accent-soft:#403663;--shadow:rgba(0,0,0,.34);--glass:rgba(31,30,38,.07);--print-bg:#262431;--wood:#5a4d3c;--ferrule:#6a6677;--screen:#121118;--moon:#7d798b;--moon2:#625e70;--sky:#c9bbff}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}@keyframes inspect{0%,12%,86%,100%{transform:translateX(0)}37%,53%{transform:translateX(-7px)}}@media(prefers-reduced-motion:no-preference){.lens{animation:inspect 9s ease-in-out infinite}}</style>
+<defs><filter id="shadow" x="-50%" y="-50%" width="200%" height="220%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#211a38" flood-opacity=".085"/></filter><filter id="soft" x="-50%" y="-130%" width="200%" height="360%"><feGaussianBlur stdDeviation="5"/></filter><clipPath id="lens-clip"><circle cx="236" cy="184" r="35"/></clipPath></defs>
+<rect x=".5" y=".5" width="279" height="315" rx="18" fill="var(--bg)" stroke="var(--border)"/>
+<text x="22" y="43" font-size="20.500" font-weight="640" fill="var(--ink)" letter-spacing="-.3">爬虫 Harness</text><text x="22" y="70" font-size="14" fill="var(--sub)">找到原文，逐字核对引文，<tspan x="22" dy="20.500">证据不够就换个找法</tspan></text>
+<path d="M247 39l11-11m-11 0h11v11" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(-52 26) scale(.965)">
+<ellipse cx="196" cy="254" rx="89" ry="6" fill="var(--shadow)" filter="url(#soft)"/>
+<g filter="url(#shadow)" transform="rotate(-5 190 185)">
+<rect x="104" y="109" width="166" height="142" rx="7" fill="var(--paper-back)" stroke="var(--line)"/>
+<line x1="124" y1="132" x2="178" y2="132" stroke="var(--line)" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="124" y1="146" x2="244" y2="146" stroke="var(--line-soft)" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g filter="url(#shadow)" transform="rotate(2.2 192 184)">
+<rect x="102" y="106" width="168" height="144" rx="7" fill="var(--paper)" stroke="var(--line)"/>
+<rect x="122" y="124" width="34" height="5" rx="2.5" fill="var(--ink)" opacity="0.78"/>
+<circle cx="246" cy="126.5" r="3.5" fill="none" stroke="var(--line)" stroke-width="1.5"/>
+<line x1="122" y1="138" x2="250" y2="138" stroke="var(--line-soft)" stroke-width="1.2"/>
+<line x1="122" y1="154" x2="246" y2="154" stroke="var(--line)" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="122" y1="167" x2="232" y2="167" stroke="var(--line)" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="120" y="177" width="126" height="13" rx="3" fill="var(--accent-soft)"/>
+<line x1="124" y1="183.5" x2="240" y2="183.5" stroke="var(--ink-soft)" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M122 193.5c22-2 46 2 70 0s34-1.8 52-0.5" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
+<path d="M113 178v14" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="122" y1="208" x2="244" y2="208" stroke="var(--line)" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="122" y1="221" x2="210" y2="221" stroke="var(--line)" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="122" y1="234" x2="172" y2="234" stroke="var(--line-soft)" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<g class="lens">
+<circle cx="239" cy="191" r="37" fill="var(--shadow)"/>
+<path d="M266 218l38 37" stroke="var(--shadow)" stroke-width="13" stroke-linecap="round"/>
+<circle cx="236" cy="184" r="35" fill="var(--paper)"/>
+<g clip-path="url(#lens-clip)">
+<rect x="196" y="170" width="84" height="26" fill="var(--accent-soft)"/>
+<line x1="200" y1="164" x2="270" y2="164" stroke="var(--line)" stroke-width="3.2" stroke-linecap="round"/>
+<text x="236" y="190" text-anchor="middle" font-size="21" font-weight="660" letter-spacing=".5" fill="var(--ink)">1966</text>
+<path d="M200 196c18-2.2 38 2.2 68-0.6" fill="none" stroke="var(--accent)" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="200" y1="209" x2="256" y2="209" stroke="var(--line)" stroke-width="3.2" stroke-linecap="round"/>
+</g>
+<circle cx="236" cy="184" r="35" fill="var(--glass)"/>
+<path d="M214 166a28 28 0 0 1 28-8" fill="none" stroke="var(--paper)" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+<circle cx="254" cy="166" r="2.2" fill="var(--paper)" opacity="0.85"/>
+<path d="M261 209l9 9" stroke="var(--ink-soft)" stroke-width="6.5" stroke-linecap="round"/>
+<path d="M268 216l34 34" stroke="var(--ink)" stroke-width="10.5" stroke-linecap="round"/>
+<path d="M273 221l24 24" stroke="var(--accent)" stroke-width="3.2" stroke-linecap="round" opacity="0.9"/>
+<circle cx="236" cy="184" r="36.5" fill="none" stroke="var(--ink)" stroke-width="4"/>
+<circle cx="236" cy="184" r="32.5" fill="none" stroke="var(--accent)" stroke-width="1.2" opacity="0.55"/>
+</g>
+</g>
+</svg>

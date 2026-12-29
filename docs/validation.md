@@ -1,4 +1,4 @@
-[Mochi 首页](../README.md)　/　[创作 Harness](harness.md) · [记忆](memory.md) · [爬虫 Harness](crawler.md) · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · **实测** · [安装](installation.md)
+[Mochi 首页](../README.md)　/　[爬虫 Harness](crawler.md) · [创作 Harness](harness.md) · [特效剪辑 Harness](film.md) · [记忆](memory.md) · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · **实测** · [安装](installation.md)
 
 # 0.3.0 · 安装包实测
 
@@ -27,6 +27,21 @@
 | 删除与重启 | 删除的作品进系统回收站，关掉再开后作品都在 |
 
 没有覆盖：真实的付费模型与语音服务、Intel 芯片的 Mac、ARM 版 Windows、需要登录的来源，以及长时间无人值守运行。
+
+## 《地出》短片走完一整轮
+
+2026 年 12 月 29 日，用 0.3.0 的 Mac 安装包，在独立的用户目录里做。分镜和画面代码事先由 Claude 写好，经本机测试接口一份份交上去，其余都由工作台完成。观众的回答也是预先写好的，所以这次验证的是流程和量测，没有验证模型自己会怎么拍。[素材和做法](../examples/earthrise/README.md#做成短片)
+
+| 项目 | 结果 |
+| --- | --- |
+| 从交稿到收工 | 6 镜、21.3 秒。排时间、混配乐和音效、量版面、按导出规则审片、请观众看、收工依次完成，约 30 秒 |
+| 导出 | [1920 × 1080、30 fps、639 帧](https://raw.githubusercontent.com/PLA-yi/mochi-local/main/examples/earthrise/earthrise.mp4)，H.264 画面与 AAC 音轨，审片通过，约 11 秒 |
+| 量版面 | 原片取 46 帧，没量出问题。故意弄坏两镜以后，量出 2 处出画、1 处叠字、2 处看不清、1 处字太小 |
+| 审片 | 把结尾拖长，停住 5.5 秒的那一段被拦下，指出第几秒、在哪一镜 |
+| 拉片 | 量出 10 处接点。问话排在第 77 帧进场，量出第 78 帧。倒片的动作写了 44 帧，量出 40 帧 |
+| 核对拉片的分析 | 漏写的一处动作被指出来，补看、补写以后再核对，没有剩下的问题 |
+
+拉片听写把配乐认成了 7 个字的人声，这条片子其实没有人说话。没有口播的片子，听写的结果不要当真。
 
 ---
 
@@ -102,7 +117,7 @@
 ## 读者可以怎样复核
 
 1. 按[安装与校验](installation.md)检查下载件。使用干净的测试目录，保留自己的作品和设置。
-2. 在「设置 → 爬虫」选择同样的来源，刷新后依次查看「最新」「单篇原文」和原链接。等后台补读后重新打开，比较同一时间范围。
+2. 在「设置 → 爬虫」选择同样的来源，刷新后依次查看「最新」「原文」和原链接。等后台补读后重新打开，比较同一时间范围。
 3. 下载[案例目录](../examples/bookshop/)的文件，在该目录运行 `shasum -a 256 -c SHA256SUMS`。如果本机装有 FFmpeg，可用下面两条命令检查媒体信息和全片解码。
 
 ```sh
@@ -110,4 +125,4 @@ ffprobe -v error -show_entries stream=codec_name,width,height,avg_frame_rate,nb_
 ffmpeg -v error -i bookshop.mp4 -f null -
 ```
 
-[Mochi 首页](../README.md)　/　[创作 Harness](harness.md) · [记忆](memory.md) · [爬虫 Harness](crawler.md) · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · **实测** · [安装](installation.md)
+[Mochi 首页](../README.md)　/　[爬虫 Harness](crawler.md) · [创作 Harness](harness.md) · [特效剪辑 Harness](film.md) · [记忆](memory.md) · [系统](architecture.md) · [功能](features.md) · [案例](bookshop.md) · **实测** · [安装](installation.md)

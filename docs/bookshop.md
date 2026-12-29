@@ -1,4 +1,4 @@
-[Mochi 首页](../README.md)　/　[创作 Harness](harness.md) · [记忆](memory.md) · [爬虫 Harness](crawler.md) · [系统](architecture.md) · [功能](features.md) · **案例** · [实测](validation.md) · [安装](installation.md)
+[Mochi 首页](../README.md)　/　[爬虫 Harness](crawler.md) · [创作 Harness](harness.md) · [特效剪辑 Harness](film.md) · [记忆](memory.md) · [系统](architecture.md) · [功能](features.md) · **案例** · [实测](validation.md) · [安装](installation.md)
 
 # 制作手记 · 一个人逛书店，可以怎么玩？
 
@@ -47,6 +47,6 @@
 
 ## 用自己的题目再做一次
 
-先写下一个亲身经历的细节，再从中找出三个读者能做的动作。把原文留作核对依据。图文检查每一页能否独立读懂，视频则静音播放一次，看看观众能否跟上每个动作。
+先写下一个亲身经历的细节，再从中找出三个读者能做的动作。把原文留作核对依据。图文检查每一页能否独立读懂，视频则静音播放一次，看看观众能否跟上每个动作。想看动作更多的一条，见[《地出》短片](film.md)。
 
-[Mochi 首页](../README.md)　/　[创作 Harness](harness.md) · [记忆](memory.md) · [爬虫 Harness](crawler.md) · [系统](architecture.md) · [功能](features.md) · **案例** · [实测](validation.md) · [安装](installation.md)
+[Mochi 首页](../README.md)　/　[爬虫 Harness](crawler.md) · [创作 Harness](harness.md) · [特效剪辑 Harness](film.md) · [记忆](memory.md) · [系统](architecture.md) · [功能](features.md) · **案例** · [实测](validation.md) · [安装](installation.md)

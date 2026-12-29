@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 288 324" width="288" height="324" role="img" aria-label="特效剪辑 Harness。画面和动作都写成代码，导出前逐帧审一遍">
+<style>:root{--bg:#f8f8fa;--border:#ececf1;--ink:#1f1e24;--ink-soft:#6c6876;--sub:#5d5a67;--muted:#8b8797;--paper:#fff;--paper-back:#f2f0f7;--line:#d5d0e0;--line-soft:#e8e5f0;--accent:#7654d6;--accent-dark:#5b3cb5;--accent-soft:#efeafc;--shadow:rgba(31,30,36,.07);--glass:rgba(255,255,255,.12);--print-bg:#f4f1fa;--wood:#efe1cc;--ferrule:#cfcad9;--screen:#211d33;--moon:#8d8899;--moon2:#6f6a7e;--sky:#c9bbff}
+@media(prefers-color-scheme:dark){:root{--bg:#17171c;--border:#292932;--ink:#f2f0f6;--ink-soft:#bab6c7;--sub:#aeaab9;--muted:#8f8b9c;--paper:#302e3b;--paper-back:#22212b;--line:#575468;--line-soft:#454252;--accent:#a589f4;--accent-dark:#8668de;--accent-soft:#403663;--shadow:rgba(0,0,0,.34);--glass:rgba(31,30,38,.07);--print-bg:#262431;--wood:#5a4d3c;--ferrule:#6a6677;--screen:#121118;--moon:#7d798b;--moon2:#625e70;--sky:#c9bbff}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}@keyframes up{0%,8%{transform:translate(0,0)}46%,78%{transform:translate(30px,-31px)}100%{transform:translate(0,0)}}@keyframes scrub{0%,8%{transform:translateX(0)}46%,78%{transform:translateX(68px)}100%{transform:translateX(0)}}@media(prefers-reduced-motion:no-preference){.earth,.hand{animation:up 9s cubic-bezier(.5,.05,.3,1) infinite}.head{animation:scrub 9s cubic-bezier(.5,.05,.3,1) infinite}}</style>
+<defs><filter id="shadow" x="-50%" y="-50%" width="200%" height="220%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#211a38" flood-opacity=".085"/></filter><filter id="soft" x="-50%" y="-130%" width="200%" height="360%"><feGaussianBlur stdDeviation="5"/></filter><clipPath id="screen"><rect x="111" y="117" width="158" height="84" rx="5"/></clipPath><radialGradient id="glow"><stop stop-color="#a98cff" stop-opacity=".55"/><stop offset="1" stop-color="#a98cff" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="279" height="315" rx="18" fill="var(--bg)" stroke="var(--border)"/>
+<text x="22" y="43" font-size="20.500" font-weight="640" fill="var(--ink)" letter-spacing="-.3">特效剪辑 Harness</text><text x="22" y="70" font-size="14" fill="var(--sub)">画面和动作都写成代码，<tspan x="22" dy="20.500">导出前逐帧审一遍</tspan></text>
+<path d="M247 39l11-11m-11 0h11v11" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(-50 26) scale(.965)">
+<ellipse cx="196" cy="254" rx="92" ry="6" fill="var(--shadow)" filter="url(#soft)"/>
+<g filter="url(#shadow)" transform="rotate(4.5 196 184)"><rect x="106" y="109" width="172" height="142" rx="7" fill="var(--paper-back)" stroke="var(--line)"/></g>
+<g filter="url(#shadow)" transform="rotate(-2 192 184)">
+<rect x="98" y="104" width="184" height="148" rx="8" fill="var(--paper)" stroke="var(--line)"/>
+<rect x="111" y="117" width="158" height="84" rx="5" fill="var(--screen)"/>
+<g clip-path="url(#screen)">
+<path d="M170 178C190 160 206 150 222 146" fill="none" stroke="var(--sky)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="1.5 5"/>
+<g class="earth"><circle cx="176" cy="177" r="17" fill="url(#glow)"/><circle cx="176" cy="177" r="11.5" fill="var(--accent)"/><path d="M167 171c5-4 11-3 14 0s-3 5-6 4-6 1-8-4ZM173 183c4-2 9-1 12 1-2 3-7 5-11 4Z" fill="var(--sky)" opacity=".75"/></g>
+<path d="M108 177c20-3 34 1 58 4s48 2 74 10 28 8 32 12v10H108Z" fill="var(--moon)"/><path d="M108 188c30-2 58 5 84 7s54 4 80 12v8H108Z" fill="var(--moon2)" opacity=".7"/>
+</g>
+<rect x="111" y="211" width="52" height="11" rx="3" fill="var(--accent-soft)" stroke="var(--accent)" stroke-opacity=".35"/><rect x="166" y="211" width="34" height="11" rx="3" fill="var(--accent-soft)" stroke="var(--accent)" stroke-opacity=".35"/><rect x="203" y="211" width="66" height="11" rx="3" fill="var(--accent-soft)" stroke="var(--accent)" stroke-opacity=".35"/>
+<path d="M113.5 233.0v4M119.65 231.5v7M125.8 233.5v3M131.95 231.0v8M138.1 232.5v5M144.25 230.5v9M150.4 232.0v6M156.55 233.5v3M162.7 231.5v7M168.85 230.0v10M175 232.0v6M181.15 233.0v4M187.3 231.0v8M193.45 232.5v5M199.60000000000002 233.5v3M205.75 232.0v6M211.9 230.5v9M218.05 232.5v5M224.2 231.5v7M230.35000000000002 233.0v4M236.5 231.0v8M242.65 232.0v6M248.8 233.5v3M254.95000000000002 232.5v5M261.1 231.5v7M267.25 233.0v4" stroke="var(--line)" stroke-width="2.2" stroke-linecap="round"/>
+<g class="head"><path d="M146 207V245" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round"/><path d="M141.500 204h9v5l-4.500 4.500l-4.500-4.500z" fill="var(--ink)"/></g>
+</g>
+<g class="hand"><path d="M186 184l29 12.500-12.300 4.700-4.900 12.300z" transform="translate(3 4)" fill="var(--shadow)"/><path d="M186 184l29 12.500-12.300 4.700-4.900 12.300z" fill="var(--accent)" stroke="var(--ink)" stroke-width="2.2" stroke-linejoin="round"/></g>
+</g>
+</svg>

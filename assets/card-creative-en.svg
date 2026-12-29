@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 288 324" width="288" height="324" role="img" aria-label="Creative Harness。Works from your own words,shows each edit as it lands">
+<style>:root{--bg:#f8f8fa;--border:#ececf1;--ink:#1f1e24;--ink-soft:#6c6876;--sub:#5d5a67;--muted:#8b8797;--paper:#fff;--paper-back:#f2f0f7;--line:#d5d0e0;--line-soft:#e8e5f0;--accent:#7654d6;--accent-dark:#5b3cb5;--accent-soft:#efeafc;--shadow:rgba(31,30,36,.07);--glass:rgba(255,255,255,.12);--print-bg:#f4f1fa;--wood:#efe1cc;--ferrule:#cfcad9;--screen:#211d33;--moon:#8d8899;--moon2:#6f6a7e;--sky:#c9bbff}
+@media(prefers-color-scheme:dark){:root{--bg:#17171c;--border:#292932;--ink:#f2f0f6;--ink-soft:#bab6c7;--sub:#aeaab9;--muted:#8f8b9c;--paper:#302e3b;--paper-back:#22212b;--line:#575468;--line-soft:#454252;--accent:#a589f4;--accent-dark:#8668de;--accent-soft:#403663;--shadow:rgba(0,0,0,.34);--glass:rgba(31,30,38,.07);--print-bg:#262431;--wood:#5a4d3c;--ferrule:#6a6677;--screen:#121118;--moon:#7d798b;--moon2:#625e70;--sky:#c9bbff}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}@keyframes settle{0%,62%,100%{transform:translate(0,0)}74%,82%{transform:translate(4px,-5px)}}@media(prefers-reduced-motion:no-preference){.pencil{animation:settle 9s ease-in-out infinite}}</style>
+<defs><filter id="shadow" x="-50%" y="-50%" width="200%" height="220%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#211a38" flood-opacity=".085"/></filter><filter id="soft" x="-50%" y="-130%" width="200%" height="360%"><feGaussianBlur stdDeviation="5"/></filter><clipPath id="print-clip"><rect x="124" y="122" width="132" height="72" rx="4"/></clipPath><pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V3" stroke="var(--paper)" stroke-width="1.2"/></pattern></defs>
+<rect x=".5" y=".5" width="279" height="315" rx="18" fill="var(--bg)" stroke="var(--border)"/>
+<text x="22" y="43" font-size="20.500" font-weight="640" fill="var(--ink)" letter-spacing="-.3">Creative Harness</text><text x="22" y="70" font-size="13.8" fill="var(--sub)">Works from your own words,<tspan x="22" dy="20.500">shows each edit as it lands</tspan></text>
+<path d="M247 39l11-11m-11 0h11v11" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(-58 26) scale(.965)">
+<ellipse cx="196" cy="254" rx="89" ry="6" fill="var(--shadow)" filter="url(#soft)"/>
+<g filter="url(#shadow)" transform="rotate(4.5 196 184)">
+<rect x="110" y="109" width="166" height="142" rx="7" fill="var(--paper-back)" stroke="var(--line)"/>
+</g>
+<g filter="url(#shadow)" transform="rotate(-2 192 184)">
+<rect x="106" y="106" width="168" height="144" rx="7" fill="var(--paper)" stroke="var(--line)"/>
+<rect x="124" y="122" width="132" height="72" rx="4" fill="var(--print-bg)" stroke="var(--line-soft)"/>
+<g clip-path="url(#print-clip)">
+<circle cx="219" cy="146" r="14.5" fill="var(--accent)"/>
+<path d="M132 136h49m-47 5h30m-24 5h31" stroke="var(--line)" stroke-linecap="round"/>
+<path d="M122 182l21-13 20-16 17 15 12-9 25 13 20-17 22 12v32H122Z" fill="var(--line)"/>
+<path d="M123 194l23-24 9 4 9-8 16 10 22-15 8 6 13-9 36 25v15H123Z" fill="var(--accent)" opacity=".6"/>
+<path d="M124 194l19-12 27 7 37-19 18 10 33-12v32H124Z" fill="var(--ink)" opacity=".94"/>
+<path d="M170 189l37-19 18 10 33-12v32H147Z" fill="url(#hatch)" opacity=".55"/>
+</g>
+<line x1="124" y1="209" x2="212" y2="209" stroke="var(--ink-soft)" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="124" y1="221" x2="246" y2="221" stroke="var(--line)" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="124" y1="233" x2="196" y2="233" stroke="var(--line)" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M122 227.5c18-2.5 34 2.5 52-0.5s28-1.5 46 0.2" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<g class="pencil">
+<path d="M225 230 L323 139" stroke="var(--shadow)" stroke-width="12" stroke-linecap="round"/>
+<g transform="translate(222 226) rotate(-43)">
+<polygon points="0,0 20,-5.5 20,5.5" fill="var(--wood)" stroke="var(--ink)" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="0,0 7.5,-2.1 7.5,2.1" fill="var(--ink)"/>
+<rect x="20" y="-5.5" width="96" height="5.5" fill="var(--accent)"/>
+<rect x="20" y="0" width="96" height="5.5" fill="var(--accent-dark)"/>
+<rect x="20" y="-5.5" width="96" height="11" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
+<rect x="116" y="-5.5" width="10" height="11" fill="var(--ferrule)" stroke="var(--ink)" stroke-width="1.2"/>
+<line x1="121" y1="-5.5" x2="121" y2="5.5" stroke="var(--ink-soft)" stroke-width="0.9"/>
+<path d="M126 -5.5h8a3.5 3.5 0 0 1 3.5 3.5v4a3.5 3.5 0 0 1-3.5 3.5h-8z" fill="var(--accent-soft)" stroke="var(--ink)" stroke-width="1.2"/>
+</g>
+</g>
+</g>
+</svg>
