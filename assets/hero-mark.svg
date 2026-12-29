@@ -77,5 +77,5 @@
 
   <line x1="102" y1="24" x2="102" y2="66" stroke="var(--rule)" stroke-width="1"/>
   <text x="119" y="45" class="wordmark">Mochi Local</text>
-  <text x="121" y="65" class="meta">CREATOR STUDIO FOR MAC</text>
+  <text x="121" y="65" class="meta">LOCAL CREATOR STUDIO</text>
 </svg>

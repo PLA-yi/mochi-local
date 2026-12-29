@@ -26,7 +26,7 @@
 | --- | --- | --- | --- |
 | [![封面](../examples/bookshop/page-01.jpg)](../examples/bookshop/page-01.jpg) | [![陌生书架](../examples/bookshop/page-02.jpg)](../examples/bookshop/page-02.jpg) | [![手写卡片](../examples/bookshop/page-03.jpg)](../examples/bookshop/page-03.jpg) | [![空出半小时](../examples/bookshop/page-04.jpg)](../examples/bookshop/page-04.jpg) |
 
-![编辑小红书图文时可以单独选择页面精修](../assets/cards-tune.png)
+![编辑小红书图文时可以只改一页，改了哪些字列在右侧](../assets/cards-live.png)
 
 ## 一条竖屏短片，四个三秒段落
 

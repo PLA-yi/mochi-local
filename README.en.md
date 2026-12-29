@@ -2,7 +2,7 @@
   <img src="assets/hero-mark.svg" width="292" alt="Mochi Local">
 </p>
 
-<p align="center">Turn sources into articles, cards and short films on your Mac.</p>
+<p align="center">Turn sources into articles, cards and short films on your own computer.</p>
 
 <p align="center">
   <a href="docs/crawler.md"><picture><source media="(max-width: 600px)" width="408" srcset="assets/hero-crawler-en-small.svg"><img src="assets/hero-crawler-en.svg" width="49%" alt="Crawler Harness — check a quote against its source"></picture></a>
@@ -10,12 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg"><img src="assets/desktop-en.svg" width="140" alt="Download desktop app · DMG · macOS 13+"></a>
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip"><img src="assets/browser-en.svg" width="140" alt="Download local web app · ZIP · macOS 13.5+"></a>
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/web-v0.3.0/Mochi-Local-Web-0.3.0-mac-arm64.zip"><img src="assets/mac-en.svg" width="140" alt="Download for Mac · ZIP · Apple silicon, macOS 13.5+"></a>
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/web-win-v0.3.0/Mochi-Local-Web-0.3.0-win-x64.zip"><img src="assets/windows-en.svg" width="140" alt="Download for Windows · ZIP · Windows 10 / 11"></a>
 </p>
 
 <p align="center">
-  Apple silicon · <a href="https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0">v0.2.0</a> · <a href="#install-and-verify">Install</a> · <a href="README.md">简体中文</a>
+  Mac (Apple silicon) · Windows 10 / 11 · <a href="https://github.com/PLA-yi/mochi-local/releases/tag/web-v0.3.0">0.3.0</a> · <a href="#install-and-verify">Install</a> · <a href="README.md">简体中文</a>
 </p>
 
 ---
@@ -45,7 +45,9 @@ Saved source cards stay with the project for quick fact-checking. Long-term auth
 
 > Shorten the opening on the second card. Keep the credit.
 
-Select that card and send Mochi the request. Preview just that page, or undo the tracked local file changes. Undo cannot recall requests already sent to a model or image service.
+Send Mochi the request. The preview turns to the card being edited, and every changed phrase is listed beside it as it happens. Compare with the original, or undo the tracked local file changes. Undo cannot recall requests already sent to a model or image service.
+
+<p align="center"><img src="assets/cards-live.png" width="100%" alt="Live editing. The preview shows the second card while the panel lists each phrase before and after."></p>
 
 <p align="center">
   <a href="examples/earthrise/01.jpg"><img width="32%" src="examples/earthrise/01.jpg" alt="Earthrise. Who took the first photograph from lunar orbit?"></a>
@@ -90,45 +92,46 @@ It uses pre-made assets laid out and exported in Mochi Local v0.1.0.
 
 ## Where to start
 
-**A question or a link**　Start with the [assistant](assets/home.png), check an item in the [research feed](assets/research.png) or [track product and model updates](docs/features.md#信息聚合与选题).
+**A question or a link**　Start with the [assistant](assets/home.png), check an item in the [research feed](assets/plaza.png) or [track product and model updates](docs/features.md#信息聚合与选题).
 
-**An existing draft**　Use the [editor](assets/writing.png) to preview WeChat and X layouts. Turn an article into a [carousel](assets/cards.png) and [refine a single card](assets/cards-tune.png).
+**An existing draft**　Use the [editor](assets/writing.png) to preview WeChat and X layouts. To make a carousel, [pick a template](assets/cards-templates.png) and Mochi starts filling it in.
 
 **Screenshots or a reference clip**　Collect your files in the [media library](assets/materials.png). Arrange shots, voice and subtitles in the [video editor](assets/book-preview.png) and export an MP4.
 
 ## Install and verify
 
-> **Before installing**　Both builds run on your Mac and keep separate libraries. The interface is in Simplified Chinese. Neither build has been notarized by Apple. Read the [installation steps](#install-and-verify) and [Apple’s guidance](https://support.apple.com/en-us/102445). Back up your projects and quit the old version before upgrading.
+> **Before installing**　Both builds run only on your own computer. The interface is in Simplified Chinese. They are not notarized by Apple or signed for Windows. Read the [installation steps](#install-and-verify) and [Apple’s guidance](https://support.apple.com/en-us/102445). Back up your projects before upgrading.
 
-**[New in v0.2.0](https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0)**　Build a product video from screenshots and narration. Edit one line and Mochi retimes the following shots, captions and sound effects.
+**[New in 0.3.0](https://github.com/PLA-yi/mochi-local/releases/tag/web-v0.3.0)**　Pick a template before making a carousel and watch each edit as it lands. Videos no longer follow a fixed format: the model decides how to tell the story. Break down a clip you like into reusable editing techniques, mention anything in the workspace with @, and run Mochi on Windows.
 
-Both downloads require an Apple silicon Mac. Use the [desktop DMG](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg) for macOS 13 or later (148 MB), or the [local web ZIP](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip) for macOS 13.5 or later (66 MB).
+The [Mac ZIP](https://github.com/PLA-yi/mochi-local/releases/download/web-v0.3.0/Mochi-Local-Web-0.3.0-mac-arm64.zip) (775 MB) needs Apple silicon and macOS 13.5 or later, and includes everything for making video. The [Windows ZIP](https://github.com/PLA-yi/mochi-local/releases/download/web-win-v0.3.0/Mochi-Local-Web-0.3.0-win-x64.zip) (69 MB) runs on 64-bit Windows 10 or 11. It handles articles, cards and topic research, but cannot make video yet. The last desktop app is [v0.2.0](https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0).
 
-### Local web version
+### On a Mac
 
-1. Save the [web ZIP](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip) and its [checksum](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip.sha256) to Downloads. Run the commands below in Terminal. Stop if the result is not `OK`.
-2. Unzip the entire folder. Keep **启动 Mochi.command** next to the **runtime** folder and double-click it. Node.js is included.
+1. Save the [Mac ZIP](https://github.com/PLA-yi/mochi-local/releases/download/web-v0.3.0/Mochi-Local-Web-0.3.0-mac-arm64.zip) and its [checksum](https://github.com/PLA-yi/mochi-local/releases/download/web-v0.3.0/Mochi-Local-Web-0.3.0-mac-arm64.zip.sha256) to Downloads. Run the commands below in Terminal. Stop if the result is not `OK`.
+2. Unzip the entire folder. Keep **启动 Mochi.command** next to the **runtime** folder and double-click it. The first launch unpacks the video tools (about 1.7 GB, no download, usually under a minute).
 3. Leave Terminal open while using Mochi. To stop the service, press **Control + C** in that window. If the browser does not open, use the local address shown in Terminal.
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c Mochi-Local-Web-0.2.0-mac-arm64.zip.sha256
+shasum -a 256 -c Mochi-Local-Web-0.3.0-mac-arm64.zip.sha256
 ```
 
-The web version runs only on your Mac. Projects are stored in `~/Documents/Mochi Web/` and settings in `~/Library/Application Support/Mochi Web/data/`, separate from the desktop app. Click **配置 AI 模型** to connect your own provider. Background tasks may use your quota.
+Projects are stored in `~/Documents/Mochi Web/` and settings in `~/Library/Application Support/Mochi Web/data/`, separate from the old desktop app. Click **配置 AI 模型** to connect your own provider. Background tasks may use your quota.
 
-### Desktop app
+### On Windows
 
-1. Download the [DMG](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg) and its [SHA-256 file](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg.sha256) into Downloads.
-2. Run the commands below in Terminal. Stop if the check fails. A matching hash verifies the file contents alone.
-3. Open the disk image and drag **Mochi Local** into **Applications**. Eject the image and launch the app from Applications.
+1. Download the [Windows ZIP](https://github.com/PLA-yi/mochi-local/releases/download/web-win-v0.3.0/Mochi-Local-Web-0.3.0-win-x64.zip) and compare its hash with the [checksum](https://github.com/PLA-yi/mochi-local/releases/download/web-win-v0.3.0/Mochi-Local-Web-0.3.0-win-x64.zip.sha256) using the command below.
+2. Right-click the ZIP and choose **Extract All**. Do not start it from inside the ZIP.
+3. Double-click **启动 Mochi.cmd**. If SmartScreen appears, check the source and hash first, then choose **More info → Run anyway**. A console window opens, followed by your browser. Closing the console window stops Mochi.
 
-```sh
-cd ~/Downloads
-shasum -a 256 -c Mochi-Local-0.2.0-mac-arm64.dmg.sha256
+```powershell
+Get-FileHash .\Mochi-Local-Web-0.3.0-win-x64.zip -Algorithm SHA256
 ```
 
-Projects default to `~/Documents/Mochi Local/`. Preferences, memory and indexes live under `~/Library/Application Support/Mochi Local/`. Fetching feeds and using online services require a network connection. Relevant text, files and preferences may be sent to the provider you choose. Provider charges may apply.
+Projects are stored in `Mochi Web` inside your Documents folder and settings in `%APPDATA%\Mochi Web\data`. Images and page captures use Edge or Chrome.
+
+Fetching feeds and using online services require a network connection. Relevant text, files and preferences may be sent to the provider you choose. Provider charges may apply.
 
 <details>
 <summary><strong>Architecture, services and data</strong></summary>
@@ -171,11 +174,11 @@ In one six-feed check, 63 of 66 items were published within 14 days. Of those, 3
 
 <a id="system"></a>
 <details>
-<summary><strong>What stays on your Mac</strong></summary>
+<summary><strong>What stays on your computer</strong></summary>
 
-![The Electron interface and command line share a local workbench, project files, settings and indexes. External services provide feeds, AI tasks and downloads.](assets/system-map.png)
+![The browser interface and command line share a local workbench, project files, settings and indexes. External services provide feeds, models, image generation and voices.](assets/system-map-web.png)
 
-Manual editing needs no AI credentials. Online services may receive relevant text, preferences or media. Some exports require Chrome. Install the video tools on first use. [Explore storage and network access](docs/architecture.md).
+Manual editing needs no AI credentials. Online services may receive relevant text, preferences or media. [Explore storage and network access](docs/architecture.md).
 
 </details>
 

@@ -9,8 +9,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: Mochi 版本和 macOS 版本 · Versions
-      placeholder: "Mochi Local 0.1.0 / macOS 15 / M2"
+      label: Mochi 版本和电脑系统 · Versions
+      placeholder: "Mochi Local 0.3.0 / macOS 15 / M2，或 Windows 11"
     validations:
       required: true
   - type: dropdown

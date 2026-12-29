@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 48" width="148" height="48" role="img" aria-label="Download for Mac">
+  <style>
+    :root{--paper:#27242e;--ink:#fff;--line:#27242e}
+    @media (prefers-color-scheme:dark) { :root{--paper:#ecebf2;--ink:#1b1b22;--line:#ecebf2} }
+    text{font:550 14px -apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",sans-serif;fill:var(--ink)}
+  </style>
+  <rect x="2.5" y="3.5" width="143" height="41" rx="11" stroke="var(--line)" fill="var(--paper)"/>
+  <g transform="translate(14 14.5) scale(.79)" fill="none" stroke="var(--ink)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15.5V6.5q0-1.5 1.5-1.5h11Q19 5 19 6.5v9M2.5 18.5h19l-1.6-3H4.1z"/></g>
+  <text x="78" y="29" text-anchor="middle">Mac</text>
+  <path d="M126 18v11m-4-4 4 4 4-4" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

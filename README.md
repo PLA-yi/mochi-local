@@ -2,7 +2,7 @@
   <img src="assets/hero-mark.svg" width="292" alt="Mochi Local">
 </p>
 
-<p align="center">在 Mac 上查原文、写文章、做图文和短片。</p>
+<p align="center">在自己的电脑上查原文、写文章、做图文和短片。</p>
 
 <p align="center">
   <a href="docs/crawler.md"><picture><source media="(max-width: 600px)" width="408" srcset="assets/hero-crawler-small.svg"><img src="assets/hero-crawler.svg" width="49%" alt="爬虫 Harness · 找到原文，核对引文和出处"></picture></a>
@@ -10,12 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg"><img src="assets/desktop-zh.svg" width="140" alt="下载桌面版 · DMG · macOS 13+"></a>
-  <a href="https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip"><img src="assets/browser-zh.svg" width="140" alt="下载本地网页版 · ZIP · macOS 13.5+"></a>
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/web-v0.3.0/Mochi-Local-Web-0.3.0-mac-arm64.zip"><img src="assets/mac-zh.svg" width="140" alt="下载 Mac 版 · ZIP · Apple 芯片，macOS 13.5+"></a>
+  <a href="https://github.com/PLA-yi/mochi-local/releases/download/web-win-v0.3.0/Mochi-Local-Web-0.3.0-win-x64.zip"><img src="assets/windows-zh.svg" width="140" alt="下载 Windows 版 · ZIP · Windows 10 / 11"></a>
 </p>
 
 <p align="center">
-  Apple 芯片 · <a href="https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0">v0.2.0</a> · <a href="docs/installation.md">安装说明</a> · <a href="README.en.md">English</a>
+  Mac（Apple 芯片）· Windows 10 / 11 · <a href="https://github.com/PLA-yi/mochi-local/releases/tag/web-v0.3.0">0.3.0</a> · <a href="docs/installation.md">安装说明</a> · <a href="README.en.md">English</a>
 </p>
 
 ---
@@ -45,7 +45,9 @@
 
 > 第二页的开头改短一点，署名留着。
 
-选中第二页，把这句话发给 Mochi，就能单独预览改过的这一页。不满意，还可以撤销本轮记录的文件修改。
+把这句话发给 Mochi，画面会翻到它正在改的那一页，哪几个字从什么改成了什么，当场列在旁边。不满意，点「看原来的」对比，或者撤销这一轮。
+
+<p align="center"><img src="assets/cards-live.png" width="100%" alt="图文边改边看。中间停在正在改的第二页，右侧列出标题和正文从什么改成了什么。"></p>
 
 <p align="center">
   <a href="examples/earthrise/01.jpg"><img width="32%" src="examples/earthrise/01.jpg" alt="封面。地出，从月球轨道看地球，谁按下了第一次快门？"></a>
@@ -92,24 +94,26 @@
 
 ## 从哪里开始
 
-- 手头只有问题或链接，先在[首页助手](assets/home.png)和[选题广场](assets/research.png)查出处。
-- 手里已经有稿子，直接进[长文编辑器](assets/writing.png)看公众号和 X 版式，或者去[画布](assets/cards.png)上[微调图文](assets/cards-tune.png)。
-- 带着截图或参考片来做视频，先整理[素材库](assets/materials.png)，再去[剪辑台](assets/book-preview.png)对字幕和配音。
+- 手头只有问题或链接，先在[首页助手](assets/home.png)和[选题广场](assets/plaza.png)查出处。
+- 手里已经有稿子，直接进[长文编辑器](assets/writing.png)看公众号和 X 版式。想做成图文，先[挑一套模板](assets/cards-templates.png)，选定后 Mochi 就开始填。
+- 带着截图或参考片来做视频，先整理[素材库](assets/materials.png)，再去[剪辑台](assets/book-preview.png)对字幕和配音。看到剪得好的片子，贴链接[拉片](docs/features.md#拉片)，把手法拆出来留着用。
 
 其余功能位置和实测情况整理在[功能地图](docs/features.md)与[版本实测](docs/validation.md)。
 
 ## 下载与首次启动
 
-> **安装前请读**　两个版本均在 Mac 本地运行，作品与设置分开保存。安装包未经 Apple 公证，请先[核对来源与文件校验值](docs/installation.md)。升级前请备份作品并退出旧版。
+> **安装前请读**　两个版本都只在自己的电脑上运行。安装包没有 Apple 公证，也没有微软签名，请先[核对来源与文件校验值](docs/installation.md)。升级前请备份作品。
 
-**[v0.2.0 新功能](https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0)**　用截图和旁白[制作产品宣传片](docs/features.md#做一支产品宣传片)。改一句台词，后面的镜头、声音和字幕会跟着调整。
+**[0.3.0 新功能](https://github.com/PLA-yi/mochi-local/releases/tag/web-v0.3.0)**　图文先选模板，改的时候边改边看。视频不再套固定片型，[讲法和画面由 AI 决定](docs/features.md#让-ai-做一条视频)。新增[拉片](docs/features.md#拉片)、用 @ 引用工作台里的内容，以及 Windows 版。
 
 | 版本 | 适用系统 | 启动方式 | 校验 |
 | --- | --- | --- | --- |
-| [Mac 桌面版 · 148 MB](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg) | Apple 芯片，macOS 13+ | 打开 DMG，拖入「应用程序」 | [SHA-256](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-0.2.0-mac-arm64.dmg.sha256) |
-| [本地网页版 · 66 MB](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip) | Apple 芯片，macOS 13.5+ | 完整解压 ZIP，双击「启动 Mochi.command」 | [SHA-256](https://github.com/PLA-yi/mochi-local/releases/download/v0.2.0/Mochi-Local-Web-0.2.0-mac-arm64.zip.sha256) |
+| [Mac 版 · 775 MB](https://github.com/PLA-yi/mochi-local/releases/download/web-v0.3.0/Mochi-Local-Web-0.3.0-mac-arm64.zip) | Apple 芯片，macOS 13.5+ | 完整解压 ZIP，双击「启动 Mochi.command」 | [SHA-256](https://github.com/PLA-yi/mochi-local/releases/download/web-v0.3.0/Mochi-Local-Web-0.3.0-mac-arm64.zip.sha256) |
+| [Windows 版 · 69 MB](https://github.com/PLA-yi/mochi-local/releases/download/web-win-v0.3.0/Mochi-Local-Web-0.3.0-win-x64.zip) | Windows 10 / 11，64 位 | 全部解压缩，双击「启动 Mochi.cmd」 | [SHA-256](https://github.com/PLA-yi/mochi-local/releases/download/web-win-v0.3.0/Mochi-Local-Web-0.3.0-win-x64.zip.sha256) |
 
-手动编辑可以直接开始。使用 AI 时，在「设置 → AI 模型」连接自己的服务，相关调用可能产生费用。部分导出需要 Chrome，视频工具首次使用时单独安装。
+Mac 版带齐了出图和做视频要用的工具，所以比较大。Windows 版能写文章、做图文、看选题，还不能做视频，出图用电脑上的 Edge 或 Chrome。
+
+手动编辑可以直接开始。使用 AI 时，在「配置 AI 模型」连接自己的服务，相关调用可能产生费用。从 0.3.0 起只提供这两个版本，桌面版最后一版是 [v0.2.0](https://github.com/PLA-yi/mochi-local/releases/tag/v0.2.0)。
 
 [安装与常见问题](docs/installation.md)　·　[安装包实测](docs/validation.md)　·　[所有版本](https://github.com/PLA-yi/mochi-local/releases)
 
@@ -168,11 +172,11 @@
 
 <a id="system"></a>
 <details>
-<summary><strong>哪些数据留在 Mac，哪些会发给服务商</strong></summary>
+<summary><strong>哪些数据留在电脑上，哪些会发给服务商</strong></summary>
 
-![系统架构图。Electron 界面与命令行共用本地工作台。作品、素材、设置与索引保存在本机，按需连接公开信息源、模型和下载服务。](assets/system-map.png)
+![系统架构图。浏览器界面与命令行共用本机工作台。作品、素材、设置与索引保存在本机，按需连接公开信息源、模型、生图与配音服务。](assets/system-map-web.png)
 
-桌面端和命令行共用项目与数据目录。你可以直接编辑本地作品。抓取、联网搜索与远程 AI 功能会连接对应服务，相关文本、素材和偏好可能发给你配置的服务商。部分图文导出依赖 Chrome，视频工具首次使用时单独安装。
+网页只在本机打开，和命令行共用项目与数据目录。你可以直接编辑本地作品。抓取、联网搜索与远程 AI 功能会连接对应服务，相关文本、素材和偏好可能发给你配置的服务商。
 
 [系统组件、存储位置和联网边界](docs/architecture.md)
 
